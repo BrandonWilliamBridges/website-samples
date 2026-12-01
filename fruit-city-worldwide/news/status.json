@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "stories": 20,
   "summaries": null,
   "feeds": [
@@ -21,7 +21,7 @@
     {
       "source": "GDACS (UN/EU disaster alerts)",
       "ok": true,
-      "items": 176
+      "items": 158
     },
     {
       "source": "Inside Climate News",
