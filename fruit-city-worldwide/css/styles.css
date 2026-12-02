@@ -321,7 +321,7 @@ li { margin-bottom: 0.4rem; }
 }
 
 .site-nav__list .nav-cta {
-  background-color: var(--gold);
+  background-color: var(--leaf);
   color: var(--white);
   padding: 0.4rem 1.1rem;
   border-radius: var(--radius);
@@ -331,7 +331,7 @@ li { margin-bottom: 0.4rem; }
 
 .site-nav__list .nav-cta:hover,
 .site-nav__list .nav-cta:focus {
-  background-color: #a87a10;
+  background-color: var(--forest);
   color: var(--white);
   border-bottom-color: transparent;
 }
