@@ -4,9 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Website Samples · Brandon Bridges</title>
-<meta name="description" content="Working copies of websites built by Brandon Bridges.">
+<meta name="description" content="Websites built by Brandon Bridges for a taco truck, a Bible-teaching ministry, a nonprofit and a mushroom grower, plus a relationship management app you can try. Open a working copy of each one.">
+<link rel="canonical" href="https://brandonwilliambridges.github.io/website-samples/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Website samples by Brandon Bridges">
+<meta property="og:description" content="Working copies of websites for a taco truck, a ministry, a nonprofit and a mushroom grower, plus a relationship management app you can try.">
+<meta property="og:url" content="https://brandonwilliambridges.github.io/website-samples/">
+<meta property="og:image" content="https://brandonwilliambridges.github.io/website-samples/previews/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Home pages of the five websites, side by side">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151714" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f6b3a'/%3E%3Crect x='6' y='8' width='20' height='16' rx='2.5' fill='%23fff'/%3E%3Cpath d='M6 12.6h20' stroke='%232f6b3a' stroke-width='1.6'/%3E%3Cpath d='M9.5 16.4h7M9.5 19.8h4.5' stroke='%232f6b3a' stroke-width='1.8' stroke-linecap='round'/%3E%3Crect x='18.6' y='15.6' width='4.6' height='5.2' rx='1' fill='%237fc28a'/%3E%3C/svg%3E">
 <style>
   :root {
+    color-scheme: light dark;
     --bg: #f6f4ef; --card: #ffffff; --ink: #1d1f1c; --muted: #5d625a; --line: #e2ded4;
     --accent: #2f6b3a; --accent-ink: #ffffff; --tag: #eef3ea; --tag-ink: #2f5a35;
   }
@@ -29,6 +42,7 @@
   .btn.primary { background: var(--accent); color: var(--accent-ink); }
   .btn.ghost { color: var(--accent); border: 1px solid var(--line); }
   .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -45,8 +59,8 @@
       <h2>Vivero de Rosas</h2>
       <p class="what">Taco truck site in Cypress, Texas, with a menu the owners can update themselves.</p>
       <div class="links">
-        <a class="btn primary" href="vivero-de-rosas/">View sample</a>
-        <a class="btn ghost" href="https://viveroderosas.com/" rel="noopener">Live site</a>
+        <a class="btn primary" href="vivero-de-rosas/">View sample<span class="sr">: Vivero de Rosas</span></a>
+        <a class="btn ghost" href="https://viveroderosas.com/" rel="noopener">Live site<span class="sr">: Vivero de Rosas</span></a>
       </div>
     </article>
 
@@ -55,8 +69,8 @@
       <h2>The Principles of the Doctrine of Christ</h2>
       <p class="what">Bible-foundations lessons for new believers, with prayers, recommended churches, three free Bible games and an ask-a-question form.</p>
       <div class="links">
-        <a class="btn primary" href="tpotdoc/">View sample</a>
-        <a class="btn ghost" href="https://tpotdoc.com/" rel="noopener">Live site</a>
+        <a class="btn primary" href="tpotdoc/">View sample<span class="sr">: The Principles of the Doctrine of Christ</span></a>
+        <a class="btn ghost" href="https://tpotdoc.com/" rel="noopener">Live site<span class="sr">: The Principles of the Doctrine of Christ</span></a>
       </div>
     </article>
 
@@ -65,8 +79,8 @@
       <h2>Fruit City Worldwide</h2>
       <p class="what">Vision site for an eco-friendly town tower, with an image gallery and a weekly news roundup.</p>
       <div class="links">
-        <a class="btn primary" href="fruit-city-worldwide/">View sample</a>
-        <a class="btn ghost" href="https://fruitcityworldwide.org/" rel="noopener">Live site</a>
+        <a class="btn primary" href="fruit-city-worldwide/">View sample<span class="sr">: Fruit City Worldwide</span></a>
+        <a class="btn ghost" href="https://fruitcityworldwide.org/" rel="noopener">Live site<span class="sr">: Fruit City Worldwide</span></a>
       </div>
     </article>
 
@@ -75,7 +89,7 @@
       <h2>Fruit City Relationship Manager</h2>
       <p class="what">A client/<wbr>customer/<wbr>donor/<wbr>investor relationship management app: contacts, organizations, follow-ups and a map for outreach. This demo uses made-up records and resets when you reload. The real one is behind a login.</p>
       <div class="links">
-        <a class="btn primary" href="fruit-city-crm-demo/">Try the demo</a>
+        <a class="btn primary" href="fruit-city-crm-demo/">Try the demo<span class="sr">: Fruit City Relationship Manager</span></a>
       </div>
     </article>
     <article class="card">
@@ -83,7 +97,7 @@
       <h2>Cypress Lion's Mane Mushrooms</h2>
       <p class="what">Local Lion's Mane grower in Cypress, Texas, part of the Houston Plant and Healing Farm network. English and Spanish.</p>
       <div class="links">
-        <a class="btn primary" href="cypress-lions-mane/">View sample</a>
+        <a class="btn primary" href="cypress-lions-mane/">View sample<span class="sr">: Cypress Lion's Mane Mushrooms</span></a>
       </div>
     </article>
   </main>
