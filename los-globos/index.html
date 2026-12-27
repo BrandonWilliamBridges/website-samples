@@ -143,12 +143,12 @@ a{color:inherit}
 .g-hero{position:relative;z-index:2}
 .g-kick{display:inline-block;background:#fff;border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500;box-shadow:0 3px 0 rgba(34,48,94,.12)}
 .g-sky h1{font-size:clamp(50px,11vw,124px);margin-top:18px;color:var(--ink)}
-.g-sky h1 span{display:block;color:var(--coral);font-size:.55em}
+.g-sky h1 span{display:block;color:#e04848;font-size:.55em}
 .g-tag{font:600 clamp(20px,3vw,28px) Fredoka,sans-serif;margin-top:12px}
 .g-sub{max-width:56ch;margin:14px auto 0;color:#3d4a78}
 .g-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
 .g-cta a{text-decoration:none;font:600 18px Fredoka,sans-serif;padding:14px 26px;border-radius:99px}
-.g-b1{background:var(--coral);color:#fff;box-shadow:0 5px 0 #d54c4c}
+.g-b1{background:var(--coral);color:var(--ink);box-shadow:0 5px 0 #d54c4c}
 .g-b2{background:#fff;color:var(--ink);box-shadow:0 5px 0 rgba(34,48,94,.18)}
 .g-chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:26px}
 .g-chips li{background:rgba(255,255,255,.75);border:2px solid #fff;border-radius:99px;padding:4px 14px;font-size:14px;font-weight:500}
@@ -171,7 +171,7 @@ a{color:inherit}
 .g-panels{max-width:860px;margin:28px auto 0;text-align:left}
 .g-panel{display:grid;grid-template-columns:1fr 1.1fr;gap:24px;align-items:center;background:var(--cream);border-radius:28px;padding:18px;border:3px solid var(--c)}
 .g-panel .ph{min-height:240px;border-radius:20px}
-.g-pk{display:inline-block;background:var(--c);color:#fff;border-radius:99px;padding:2px 12px;font:600 13px Fredoka,sans-serif;text-shadow:0 1px 0 rgba(0,0,0,.2)}
+.g-pk{display:inline-block;background:var(--c);color:var(--ink);border-radius:99px;padding:2px 12px;font:600 13px Fredoka,sans-serif}
 .g-panel h3{font-size:30px;margin:10px 0 8px}
 .g-panel p{color:#3d4a78}
 .g-price{margin-top:12px!important;font-size:15px}
@@ -186,7 +186,7 @@ a{color:inherit}
 .g-how h2{text-align:center;margin-bottom:28px}
 .g-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .g-steps li{background:#fff;border-radius:40px 40px 40px 12px;padding:26px 22px;position:relative;box-shadow:0 6px 0 rgba(34,48,94,.08)}
-.g-steps b{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;font:700 24px Fredoka,sans-serif;color:#fff;background:var(--coral);margin-bottom:12px}
+.g-steps b{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;font:700 24px Fredoka,sans-serif;color:var(--ink);background:var(--coral);margin-bottom:12px}
 .g-steps li:nth-child(2) b{background:var(--lil)}.g-steps li:nth-child(3) b{background:var(--mint)}
 .g-steps h3{font-size:24px;margin-bottom:6px}
 .g-steps p{color:#3d4a78;font-size:16px}
@@ -202,7 +202,7 @@ a{color:inherit}
 .g-form h3{font-size:32px}
 .g-fl{color:#3d4a78;margin-top:-4px!important}
 .g-form input,.g-form textarea{border:2px solid #c9d3ec;border-radius:14px}
-.g-form button{background:var(--coral);color:#fff;border:0;border-radius:99px;padding:14px;font:600 18px Fredoka,sans-serif;box-shadow:0 5px 0 #d54c4c}
+.g-form button{background:var(--coral);color:var(--ink);border:0;border-radius:99px;padding:14px;font:600 18px Fredoka,sans-serif;box-shadow:0 5px 0 #d54c4c}
 .g-form .fst{color:#3d4a78}
 .g-side{display:grid;gap:14px}
 .g-side .ph{min-height:320px;border-radius:200px 200px 28px 28px}
@@ -225,6 +225,7 @@ a{color:inherit}
 .g-foot a{color:#fff}
 @media (max-width:760px){
   .g-panel{grid-template-columns:1fr}
+  .g-faq .faq{padding-left:22px}
   .g-bal{width:30%}
   .g-steps,.g-vgrid{grid-template-columns:1fr}
   .g-visit .in{grid-template-columns:1fr}.g-land{max-width:200px;width:100%;margin:0 auto}
@@ -234,7 +235,7 @@ a{color:inherit}
 }
 
 /* ================= 2 · EL TALLER: cake workshop ================= */
-.t{--ink:#2d1b12;--kraft:#efe4d2;--grid:#dccdb2;--tom:#d9472b;--butter:#f3c969;--paper:#fffaf1;
+.t{--ink:#2d1b12;--kraft:#efe4d2;--grid:#dccdb2;--tom:#cd4025;--butter:#f3c969;--paper:#fffaf1;
   background:var(--kraft) linear-gradient(transparent 23px,var(--grid) 24px) 0 0/100% 24px;color:var(--ink);font:16px/1.6 'Space Grotesk',system-ui,sans-serif;--ph1:#e2d4bb;--ph2:#eadfca;--rad:4px}
 .t h1,.t h2,.t h3{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.02}
 .t-mono,.t-n,.t i,.t-corner,.t dt,.t-rows li > span,.t-tab th{font-family:'IBM Plex Mono',ui-monospace,monospace;font-style:normal}
@@ -248,7 +249,7 @@ a{color:inherit}
 .t-cta a{text-decoration:none;font-weight:700;padding:13px 20px;border:2.5px solid var(--ink);border-radius:4px}
 .t-b1{background:var(--ink);color:var(--kraft)}
 .t-b2{background:var(--paper)}
-.t-ticket{background:var(--paper);border:2.5px solid var(--ink);border-radius:6px;padding:0 0 18px;position:relative;box-shadow:6px 6px 0 var(--ink);transform:rotate(1.2deg);
+.t-ticket{background:var(--paper);border:2.5px solid var(--ink);border-radius:6px;padding:0 0 56px;position:relative;box-shadow:6px 6px 0 var(--ink);transform:rotate(1.2deg);
   -webkit-mask:radial-gradient(9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
 .t-th{background:var(--ink);color:var(--kraft);font:600 13px 'IBM Plex Mono',monospace;letter-spacing:.12em;padding:10px 16px;display:flex;justify-content:space-between}
 .t-th > span:last-child{color:var(--butter)}
@@ -256,7 +257,7 @@ a{color:inherit}
 .t-ticket dl div{display:grid;grid-template-columns:84px 1fr;gap:8px;padding:8px 0;border-bottom:1.5px dashed var(--grid)}
 .t-ticket dt{font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding-top:3px}
 .t-ticket dd{margin:0;font-weight:500}
-.t-stamp{position:absolute;right:14px;bottom:-14px;border:3px solid var(--tom);color:var(--tom);font:600 13px 'IBM Plex Mono',monospace;letter-spacing:.1em;padding:6px 10px;transform:rotate(-8deg);background:var(--paper)}
+.t-stamp{position:absolute;right:16px;bottom:14px;border:3px solid var(--tom);color:var(--tom);font:600 13px 'IBM Plex Mono',monospace;letter-spacing:.1em;padding:6px 10px;transform:rotate(-8deg);background:var(--paper)}
 .t-head{display:flex;gap:6px 20px;align-items:baseline;flex-wrap:wrap;margin-bottom:24px}
 .t-head h2{font-size:clamp(30px,4.6vw,50px);display:flex;align-items:baseline;gap:14px}
 .t-head p{flex:1 1 320px;font-size:15px}
@@ -332,12 +333,12 @@ a{color:inherit}
 }
 
 /* ================= 3 · BODA: quiet luxury ================= */
-.b{--iv:#f7f3ec;--ch:#2f2c28;--sage:#7f8f78;--taupe:#cbbca9;--blush:#efe5dc;--soft:#6e665d;
+.b{--iv:#f7f3ec;--ch:#2f2c28;--sage:#7f8f78;--sage-t:#5d6a58;--taupe:#cbbca9;--blush:#efe5dc;--soft:#6e665d;
   background:var(--iv);color:var(--ch);font:300 16px/1.8 Montserrat,system-ui,sans-serif;--ph1:#ebe4da;--ph2:#f1ebe3;--rad:0}
 .b h1,.b h2,.b h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;line-height:1.08}
 .b h2{font-size:clamp(32px,4.6vw,52px);text-align:center}
 .b em{font-style:italic;color:var(--sage)}
-.b-cap{display:block;font:500 11px Montserrat,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--sage);text-align:center;margin-bottom:14px!important}
+.b-cap{display:block;font:500 11px Montserrat,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--sage-t);text-align:center;margin-bottom:14px!important}
 .b-note{text-align:center;font-size:13px;font-style:italic;color:var(--soft);margin-top:10px!important}
 .b-hero{padding:64px 0 72px;text-align:center;border-bottom:1px solid var(--taupe)}
 .b-cake{width:min(230px,62vw);height:auto;color:var(--ch);display:block;margin:6px auto 18px}
@@ -366,7 +367,7 @@ a{color:inherit}
 .b-line li{display:grid;grid-template-columns:1fr 64px 1fr;align-items:start}
 .b-line li > div{grid-column:3;padding:6px 0 0 8px}
 .b-line li:nth-child(even) > div{grid-column:1;grid-row:1;text-align:right;padding:6px 8px 0 0}
-.b-num{grid-column:2;grid-row:1;justify-self:center;position:relative;z-index:1;width:52px;height:52px;border-radius:50%;background:var(--iv);border:1px solid var(--sage);display:grid;place-items:center;font:italic 500 20px 'Cormorant Garamond',serif;color:var(--sage)}
+.b-num{grid-column:2;grid-row:1;justify-self:center;position:relative;z-index:1;width:52px;height:52px;border-radius:50%;background:var(--iv);border:1px solid var(--sage);display:grid;place-items:center;font:italic 500 20px 'Cormorant Garamond',serif;color:var(--sage-t)}
 .b-line h3{font-size:28px;margin-bottom:6px}
 .b-line p{color:var(--soft);font-size:15px}
 .b-trip{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:10px;padding:10px;background:var(--iv)}
@@ -386,10 +387,10 @@ a{color:inherit}
 .b-inqg{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
 .b-inq .b-copy p{color:#cfc6bb}
 .b-inq em{color:#b9c6b2}
-.b-form{gap:16px}
+.b-form{gap:16px;color-scheme:dark}
 .b-form label{font:500 11px Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfc6bb}
 .b-form input,.b-form textarea{background:transparent;color:var(--iv);border:0;border-bottom:1px solid #8c8378;border-radius:0;padding:10px 0;font:400 20px 'Cormorant Garamond',serif;letter-spacing:0;text-transform:none}
-.b-form input:focus,.b-form textarea:focus{outline:none;border-bottom-color:var(--iv)}
+.b-form input:focus,.b-form textarea:focus{outline:none;border-bottom-color:var(--iv);box-shadow:0 2px 0 var(--iv)}
 .b-pair{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
 .b-form button{background:var(--iv);color:var(--ch);border:0;padding:16px;font:500 12px Montserrat,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin-top:6px}
 .b-form .fst{color:#cfc6bb}
@@ -420,7 +421,7 @@ a{color:inherit}
 }
 
 /* ================= 4 · TRES LECHES: milk and caramel ================= */
-.l{--car:#c47a2c;--dul:#5a3418;--cream:#f6e7cc;--milk:#fffaf1;--cin:#a0522d;--soft:#7a5a43;
+.l{--car:#c47a2c;--choc:#2f1808;--dul:#5a3418;--cream:#f6e7cc;--milk:#fffaf1;--cin:#a0522d;--soft:#7a5a43;
   background:var(--milk);color:var(--dul);font:17px/1.65 Karla,system-ui,sans-serif;--ph1:#efdcbc;--ph2:#f6e9d2;--rad:18px}
 .l h1,.l h2,.l h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.04;letter-spacing:-.01em}
 .l h2{font-size:clamp(34px,5vw,56px)}
@@ -429,15 +430,15 @@ a{color:inherit}
 .l-drip svg{display:block;width:100%;height:clamp(44px,6vw,80px)}
 .l-hero{background:var(--car);color:var(--milk);padding:56px 0 34px}
 .l-heroG{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.l-kick{font:700 13px Karla,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.l-kick{font:700 13px Karla,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--choc)}
 .l-hero h1{font-size:clamp(46px,8vw,96px);margin-top:14px}
 .l-hero h1 em{color:#fff1d6}
-.l-sub{font-size:19px;max-width:48ch;margin-top:18px!important;color:#fff3df}
+.l-sub{font-size:19px;max-width:48ch;margin-top:18px!important;color:var(--choc)}
 .l-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .l-cta a{text-decoration:none;font-weight:700;padding:14px 24px;border-radius:99px}
 .l-b1{background:var(--dul);color:var(--milk)}
 .l-b2{background:var(--milk);color:var(--dul)}
-.l-rate{margin-top:18px!important;font-size:15px;color:#fff3df}
+.l-rate{margin-top:18px!important;font-size:15px;color:var(--choc)}
 .l-bowl{position:relative}
 .l-bowl .ph{aspect-ratio:1;min-height:0;border-radius:50%;border:10px solid var(--milk);box-shadow:0 18px 0 -6px var(--dul)}
 .l-badge{position:absolute;left:-6px;top:8%;width:104px;height:104px;border-radius:50%;background:var(--dul);color:var(--milk);display:grid;place-content:center;text-align:center;font:italic 600 18px/1 Fraunces,serif;transform:rotate(-12deg);box-shadow:0 0 0 4px var(--milk)}
@@ -490,7 +491,7 @@ a{color:inherit}
 .l-form{background:var(--cream);border-radius:28px;padding:26px}
 .l-form h3{font-size:32px}
 .l-form input,.l-form textarea{border:2px solid #e3c99d;border-radius:14px}
-.l-form button{background:var(--car);color:#fff;border:0;border-radius:99px;padding:14px;font-weight:700;font-size:17px}
+.l-form button{background:var(--dul);color:var(--milk);border:0;border-radius:99px;padding:14px;font-weight:700;font-size:17px}
 .l-form .fst{color:var(--soft)}
 .l-visit{display:grid;gap:14px}
 .l-visit dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px}
@@ -527,13 +528,14 @@ a{color:inherit}
 .vt-k{display:block;font:700 12px 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--glass)}
 .vt-top{padding:48px 0 28px;background:radial-gradient(80% 120% at 50% -20%,#2a3f47 0%,var(--night) 70%)}
 .vt-topg{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:end}
-.vt-top h1{font-size:clamp(46px,9vw,112px);text-transform:uppercase;margin-top:12px}
+.vt-top h1{font-size:clamp(min(46px,13vw),9vw,112px);text-transform:uppercase;margin-top:12px}
 .vt-top h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--glass)}
 .vt-intro p{color:#c9d6d4;font-size:18px}
 .vt-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .vt-cta a{text-decoration:none;font-weight:700;padding:12px 20px;border-radius:99px}
-.vt-b1{background:var(--cherry);color:#fff}
+.vt-b1{background:var(--cherry);color:var(--deep)}
 .vt-b2{border:1.5px solid var(--glass);color:var(--glass)}
+.vt-hid{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .vt-case{padding:28px 0 72px;background:linear-gradient(var(--night),var(--deep))}
 .vt-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;position:sticky;top:56px;z-index:4;padding:12px 0;background:rgba(17,26,31,.92);backdrop-filter:blur(6px)}
 .vt-chips{display:flex;gap:8px;flex-wrap:wrap}
@@ -550,15 +552,15 @@ a{color:inherit}
 .vt-item .ph{min-height:0;aspect-ratio:4/3;cursor:zoom-in;box-shadow:0 10px 24px rgba(0,0,0,.5);transition:transform .2s}
 .vt-item .ph:hover,.vt-item .ph:focus-visible{transform:translateY(-4px)}
 .vt-item .ph:focus-visible{outline:2px solid var(--cherry);outline-offset:3px}
-.vt-lab{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:end;padding:12px 2px 4px;flex:1}
+.vt-lab{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:end;align-content:start;padding:12px 2px 4px;flex:1}
 .vt-cat{grid-column:1/-1;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--glass)}
 .vt-lab h3{font-size:19px;line-height:1.15}
 .vt-lab em{font-style:normal;font-weight:700;font-size:13px;color:var(--deep);background:var(--warm);border-radius:99px;padding:3px 10px;white-space:nowrap}
 .vt-band{background:var(--cherry);color:#fff;padding:64px 0}
 .vt-bandg{display:grid;grid-template-columns:.9fr 1.1fr;gap:32px;align-items:center}
 .vt-band h2{font-size:clamp(34px,5.5vw,64px)}
-.vt-band p{font-size:18px}
-.vt-rate{margin-top:12px!important;font-size:15px!important;opacity:.95}
+.vt-band p{font-size:18px;font-weight:500;color:var(--deep)}
+.vt-rate{margin-top:12px!important;font-size:15px!important}
 .vt-how{padding:72px 0}
 .vt-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
 .vt-steps li{border:1px solid #2f434b;border-radius:10px;padding:22px;background:linear-gradient(160deg,rgba(184,239,228,.08),transparent 50%)}
@@ -567,11 +569,11 @@ a{color:inherit}
 .vt-steps p{color:#c9d6d4}
 .vt-order{padding:72px 0;background:var(--panel)}
 .vt-ophoto .ph{min-height:420px;border:1px solid #3b5058}
-.vt-form{border:1px solid #3b5058;border-radius:10px;padding:24px;background:var(--night)}
+.vt-form{color-scheme:dark;border:1px solid #3b5058;border-radius:10px;padding:24px;background:var(--night)}
 .vt-form h3{font-size:30px}
 .vt-form label{color:#c9d6d4}
 .vt-form input,.vt-form textarea{background:var(--panel);color:#fff;border:1px solid #3b5058;border-radius:8px}
-.vt-form button{background:var(--cherry);color:#fff;border:0;border-radius:99px;padding:14px;font-weight:700;font-size:16px}
+.vt-form button{background:var(--cherry);color:var(--deep);border:0;border-radius:99px;padding:14px;font-weight:700;font-size:16px}
 .vt-form .fst{color:#c9d6d4}
 .vt-visit{padding:56px 0;border-bottom:1px solid #22323a}
 .vt-vg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -597,7 +599,7 @@ a{color:inherit}
   .vt-bar{top:100px}
   .vt-ophoto .ph{min-height:260px}
   .vt-lab{grid-template-columns:1fr}.vt-lab em{justify-self:start}
-  .vt-lab h3{font-size:16px}
+  .vt-lab h3{font-size:clamp(13px,4.1vw,16px)}
   .vt-item{padding:0}
   .vt-chips button{padding:7px 12px;font-size:13px}
 }
@@ -620,13 +622,13 @@ a{color:inherit}
 .c-sticker{display:inline-block;background:var(--lime);color:var(--ink);font:400 22px 'Lilita One',sans-serif;padding:8px 18px;border-radius:12px;transform:rotate(-3deg);box-shadow:4px 4px 0 var(--ink)}
 .c-hero h1{font-size:clamp(46px,9.5vw,118px);margin-top:22px;text-shadow:5px 5px 0 var(--ink)}
 .c-hero h1 :is(.en,.es) span{color:var(--sun)}
-.c-sub{max-width:52ch;margin:18px auto 0;font-size:18px;color:#ece6ff}
+.c-sub{max-width:52ch;margin:18px auto 0;font-size:18px;color:#ece6ff;background:var(--grape);box-shadow:0 0 10px 6px var(--grape)}
 .c-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
 .c-cta a{text-decoration:none;font:400 20px 'Lilita One',sans-serif;padding:14px 26px;border-radius:16px;border:3px solid var(--ink)}
-.c-b1{background:var(--tang);color:#fff;box-shadow:5px 5px 0 var(--ink)}
+.c-b1{background:var(--tang);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
 .c-b2{background:#fff;color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
 .c-facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:28px}
-.c-facts li{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.5);border-radius:99px;padding:4px 14px;font-size:14px;font-weight:500}
+.c-facts li{background:#7149e4;border:2px solid #ad95f0;border-radius:99px;padding:4px 14px;font-size:14px;font-weight:500}
 .c-themes{padding:72px 0;background:var(--lav)}
 .c-tg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .c-stage{--bg:#ffe3f1;--t1:#fff;--t2:#f6b8d8;--ic:#c9b6ff;--dots:#9fe3ff;--star:#ffd23f;text-align:center}
@@ -674,8 +676,8 @@ a{color:inherit}
 .c-how h2{text-align:center;color:var(--lime)}
 .c-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
 .c-steps li{background:#2a1d54;border-radius:24px;padding:24px;border:2px dashed #6a58a8}
-.c-steps b{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--tang);font:400 36px 'Lilita One',sans-serif;margin-bottom:12px;box-shadow:0 0 0 6px #2a1d54,0 0 0 9px var(--tang)}
-.c-steps li:nth-child(2) b{background:var(--grape);box-shadow:0 0 0 6px #2a1d54,0 0 0 9px var(--grape)}
+.c-steps b{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--tang);color:var(--ink);font:400 36px 'Lilita One',sans-serif;margin-bottom:12px;box-shadow:0 0 0 6px #2a1d54,0 0 0 9px var(--tang)}
+.c-steps li:nth-child(2) b{background:var(--grape);color:#fff;box-shadow:0 0 0 6px #2a1d54,0 0 0 9px var(--grape)}
 .c-steps li:nth-child(3) b{background:var(--lime);color:var(--ink);box-shadow:0 0 0 6px #2a1d54,0 0 0 9px var(--lime)}
 .c-steps h3{font-size:28px;margin-bottom:6px}
 .c-steps p{color:#d9d2f3}
@@ -888,7 +890,7 @@ a{color:inherit}
           <div class="ph has-img" data-slot="4"></div>
           <div><span class="g-pk"><span class="en">Balloon 1 · Birthday</span><span class="es">Globo 1 · Cumpleaños</span></span><h3><span class="en">Birthday cakes</span><span class="es">Pasteles de cumpleaños</span></h3><p><span class="en">First birthday or fiftieth, we make it look like the party. Tell us the name, the age, the colors and the theme, and how many people are coming.</span><span class="es">Primer cumpleaños o el número cincuenta, lo hacemos con la cara de la fiesta. Dinos el nombre, la edad, los colores, el tema y cuántas personas van.</span></p><p class="g-price"><span class="en">Price</span><span class="es">Precio</span> <b><span class="en">Ask</span><span class="es">Pregunta</span></b></p><a href="#globos-order" data-scroll><span class="en">Ask for this cake</span><span class="es">Pide este pastel</span> →</a></div>
         </article>
-        <article class="g-panel" id="g-p2" style="--c:#9b7bff">
+        <article class="g-panel" id="g-p2" style="--c:#a589ff">
           <div class="ph" data-slot="3"></div>
           <div><span class="g-pk"><span class="en">Balloon 2 · Wedding</span><span class="es">Globo 2 · Boda</span></span><h3><span class="en">Wedding cakes</span><span class="es">Pasteles de boda</span></h3><p><span class="en">Tiered cakes decorated in your wedding colors. Bring your ideas and your pictures, and we'll plan the cake together, from the size to the last detail on top.</span><span class="es">Pasteles de pisos decorados con los colores de tu boda. Trae tus ideas y tus fotos y planeamos el pastel juntos, desde el tamaño hasta el último detalle de arriba.</span></p><p class="g-price"><span class="en">Price</span><span class="es">Precio</span> <b><span class="en">Ask</span><span class="es">Pregunta</span></b></p><a href="#globos-order" data-scroll><span class="en">Ask for this cake</span><span class="es">Pide este pastel</span> →</a></div>
         </article>
@@ -897,11 +899,11 @@ a{color:inherit}
           <div><span class="g-pk"><span class="en">Balloon 3 · Tres leches</span><span class="es">Globo 3 · Tres leches</span></span><h3>Tres leches</h3><p><span class="en">Soft sponge cake soaked in three kinds of milk. It's the cake our customers bring up in several of their Google reviews. Ask what sizes and flavors we have.</span><span class="es">Bizcocho suave remojado en tres tipos de leche. Es el pastel que nuestros clientes mencionan en varias de sus reseñas de Google. Pregunta qué tamaños y sabores tenemos.</span></p><p class="g-price"><span class="en">Price</span><span class="es">Precio</span> <b><span class="en">Ask</span><span class="es">Pregunta</span></b></p><a href="#globos-order" data-scroll><span class="en">Ask for this cake</span><span class="es">Pide este pastel</span> →</a></div>
         </article>
         <article class="g-panel" id="g-p4" style="--c:#37c8a0">
-          <div class="ph has-img" data-slot="1"></div>
+          <div class="ph" data-slot="1" data-en="A quinceañera cake" data-es="Un pastel de quinceañera"></div>
           <div><span class="g-pk"><span class="en">Balloon 4 · Sample item</span><span class="es">Globo 4 · Ejemplo de muestra</span></span><h3><span class="en">Quinceañera cakes</span><span class="es">Pasteles de quinceañera</span></h3><p><span class="en">For fifteen years, a cake as big as the celebration. Tell us her colors and the style of the party, and bring the dress or decoration pictures you already have.</span><span class="es">Para los quince años, un pastel tan grande como la celebración. Dinos sus colores y el estilo de la fiesta, y trae las fotos del vestido o de la decoración que ya tengas.</span></p><p class="g-price"><span class="en">Price</span><span class="es">Precio</span> <b><span class="en">Ask</span><span class="es">Pregunta</span></b></p><a href="#globos-order" data-scroll><span class="en">Ask for this cake</span><span class="es">Pide este pastel</span> →</a></div>
         </article>
         <article class="g-panel" id="g-p5" style="--c:#3fa9f5">
-          <div class="ph has-img" data-slot="2"></div>
+          <div class="ph" data-slot="2" data-en="A cake made from a picture" data-es="Un pastel hecho de una foto"></div>
           <div><span class="g-pk"><span class="en">Balloon 5 · Your idea</span><span class="es">Globo 5 · Tu idea</span></span><h3><span class="en">Your inspiration picture</span><span class="es">Tu foto de inspiración</span></h3><p><span class="en">Saw a cake you love online, at a party or in a magazine? Show us the picture. We'll use it as our guide and make yours look like it.</span><span class="es">¿Viste un pastel que te encantó en internet, en una fiesta o en una revista? Enséñanos la foto. La usamos de guía y hacemos el tuyo igualito.</span></p><p class="g-price"><span class="en">Price</span><span class="es">Precio</span> <b><span class="en">Ask</span><span class="es">Pregunta</span></b></p><a href="#globos-order" data-scroll><span class="en">Ask for this cake</span><span class="es">Pide este pastel</span> →</a></div>
         </article>
       </div>
@@ -934,7 +936,7 @@ a{color:inherit}
 
   <section class="g-gal">
     <div class="in">
-      <h2><span class="en">Straight from our kitchen</span><span class="es">Recién salidos de la cocina</span></h2>
+      <h2><span class="en">What we bake</span><span class="es">Lo que horneamos</span></h2>
       <div class="g-blobs">
         <div class="ph has-img rl b1" data-slot="4"></div>
         <div class="ph rl b2" data-slot="3"></div>
@@ -979,7 +981,7 @@ a{color:inherit}
       </form>
       <div class="g-side">
         <div class="ph has-img" data-slot="1"></div>
-        <p><span class="en">Got a picture? Bring it when you come by, or show it to us when you call back.</span><span class="es">¿Tienes una foto? Tráela cuando vengas, o enséñanosla cuando te llamemos.</span></p>
+        <p><span class="en">Got a picture? Bring it when you come by, or show it to us when we call you back.</span><span class="es">¿Tienes una foto? Tráela cuando vengas, o enséñanosla cuando te llamemos.</span></p>
       </div>
     </div>
   </section>
@@ -1427,9 +1429,9 @@ a{color:inherit}
       <p class="l-note"><span class="en">Sample flavors: we'll put in your real flavors, sizes and prices.</span><span class="es">Sabores de muestra: pondremos sus sabores, tamaños y precios reales.</span></p>
       <div class="l-cards">
         <article class="l-card" style="--c:#f3d9a8"><div class="ph has-img" data-slot="5"></div><div class="l-cb"><span><span class="en">Sample flavor</span><span class="es">Sabor de muestra</span></span><h3><span class="en">Classic</span><span class="es">Clásico</span></h3><p><span class="en">The original: three milks, nothing else to distract you.</span><span class="es">El original: tres leches y nada más que te distraiga.</span></p><em><span class="en">Price: Ask</span><span class="es">Precio: Pregunta</span></em></div></article>
-        <article class="l-card" style="--c:#8a5a3b"><div class="ph has-img" data-slot="2"></div><div class="l-cb"><span><span class="en">Sample flavor</span><span class="es">Sabor de muestra</span></span><h3><span class="en">Chocolate</span><span class="es">Chocolate</span></h3><p><span class="en">A chocolate sponge, soaked the same way.</span><span class="es">Un bizcocho de chocolate, remojado igual.</span></p><em><span class="en">Price: Ask</span><span class="es">Precio: Pregunta</span></em></div></article>
-        <article class="l-card" style="--c:#f2a7a0"><div class="ph has-img" data-slot="4"></div><div class="l-cb"><span><span class="en">Sample flavor</span><span class="es">Sabor de muestra</span></span><h3><span class="en">Strawberry</span><span class="es">Fresa</span></h3><p><span class="en">Strawberries on top for a fresh, pink finish.</span><span class="es">Fresas encima para un final fresco y rosita.</span></p><em><span class="en">Price: Ask</span><span class="es">Precio: Pregunta</span></em></div></article>
-        <article class="l-card" style="--c:#c9a27a"><div class="ph has-img" data-slot="6"></div><div class="l-cb"><span><span class="en">Sample flavor</span><span class="es">Sabor de muestra</span></span><h3><span class="en">Café</span><span class="es">Café</span></h3><p><span class="en">A little coffee in the soak, for grown-up parties.</span><span class="es">Un poco de café en el remojo, para fiestas de grandes.</span></p><em><span class="en">Price: Ask</span><span class="es">Precio: Pregunta</span></em></div></article>
+        <article class="l-card" style="--c:#8a5a3b"><div class="ph" data-slot="2" data-en="A chocolate tres leches" data-es="Un tres leches de chocolate"></div><div class="l-cb"><span><span class="en">Sample flavor</span><span class="es">Sabor de muestra</span></span><h3><span class="en">Chocolate</span><span class="es">Chocolate</span></h3><p><span class="en">A chocolate sponge, soaked the same way.</span><span class="es">Un bizcocho de chocolate, remojado igual.</span></p><em><span class="en">Price: Ask</span><span class="es">Precio: Pregunta</span></em></div></article>
+        <article class="l-card" style="--c:#f2a7a0"><div class="ph has-img" data-slot="5"></div><div class="l-cb"><span><span class="en">Sample flavor</span><span class="es">Sabor de muestra</span></span><h3><span class="en">Strawberry</span><span class="es">Fresa</span></h3><p><span class="en">Strawberries on top for a fresh, pink finish.</span><span class="es">Fresas encima para un final fresco y rosita.</span></p><em><span class="en">Price: Ask</span><span class="es">Precio: Pregunta</span></em></div></article>
+        <article class="l-card" style="--c:#c9a27a"><div class="ph" data-slot="6" data-en="A coffee tres leches" data-es="Un tres leches de café"></div><div class="l-cb"><span><span class="en">Sample flavor</span><span class="es">Sabor de muestra</span></span><h3><span class="en">Café</span><span class="es">Café</span></h3><p><span class="en">A little coffee in the soak, for grown-up parties.</span><span class="es">Un poco de café en el remojo, para fiestas de grandes.</span></p><em><span class="en">Price: Ask</span><span class="es">Precio: Pregunta</span></em></div></article>
       </div>
     </div>
   </section>
@@ -1538,7 +1540,7 @@ a{color:inherit}
         <h1>Los Globos <span>Bakery</span></h1>
       </div>
       <div class="vt-intro">
-        <p><span class="en">Look first, then call. Every cake in this case was made to order. Find one you like, or bring your own picture, and we'll make yours.</span><span class="es">Primero mira, luego llama. Cada pastel de esta vitrina se hizo por encargo. Encuentra uno que te guste, o trae tu propia foto, y hacemos el tuyo.</span></p>
+        <p><span class="en">Look first, then call. Every cake is made to order. Find one you like, or bring your own picture, and we'll make yours.</span><span class="es">Primero mira, luego llama. Cada pastel se hace por encargo. Encuentra uno que te guste, o trae tu propia foto, y hacemos el tuyo.</span></p>
         <div class="vt-cta"><a class="vt-b1" href="tel:+18328688903"><span class="en">Call</span><span class="es">Llama al</span> (832) 868-8903</a><a class="vt-b2" href="#vitrina-order" data-scroll><span class="en">Ask for a cake</span><span class="es">Pide un pastel</span></a></div>
       </div>
     </div>
@@ -1546,6 +1548,7 @@ a{color:inherit}
 
   <section class="vt-case" id="vitrina-case">
     <div class="in">
+      <h2 class="vt-hid"><span class="en">Cakes</span><span class="es">Pasteles</span></h2>
       <div class="vt-bar">
         <div class="vt-chips" role="group" aria-label="Filter / Filtrar">
           <button type="button" data-f="all" aria-pressed="true"><span class="en">All</span><span class="es">Todos</span></button>
@@ -1560,13 +1563,13 @@ a{color:inherit}
       <div class="vt-shelf" id="vt-shelf">
         <article class="vt-item" data-cat="wedding"><div class="ph" data-slot="3"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Wedding</span><span class="es">Boda</span></span><h3><span class="en">Three-tier wedding cake</span><span class="es">Pastel de boda de tres pisos</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
         <article class="vt-item" data-cat="birthday"><div class="ph has-img" data-slot="4"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Birthday</span><span class="es">Cumpleaños</span></span><h3><span class="en">Birthday cake in your colors</span><span class="es">Pastel de cumpleaños con tus colores</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
+        <article class="vt-item" data-cat="quince"><div class="ph" data-slot="2" data-en="A quinceañera cake" data-es="Un pastel de quinceañera"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Quinceañera · sample</span><span class="es">Quinceañera · muestra</span></span><h3><span class="en">Quinceañera cake</span><span class="es">Pastel de quinceañera</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
         <article class="vt-item" data-cat="tres"><div class="ph has-img" data-slot="5"></div><div class="vt-lab"><span class="vt-cat">Tres leches</span><h3><span class="en">Classic tres leches</span><span class="es">Tres leches clásico</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
-        <article class="vt-item" data-cat="quince"><div class="ph has-img" data-slot="2"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Quinceañera · sample</span><span class="es">Quinceañera · muestra</span></span><h3><span class="en">Quinceañera cake</span><span class="es">Pastel de quinceañera</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
-        <article class="vt-item" data-cat="wedding"><div class="ph has-img" data-slot="1"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Wedding</span><span class="es">Boda</span></span><h3><span class="en">Matched to the couple's picture</span><span class="es">Igual a la foto de los novios</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
-        <article class="vt-item" data-cat="birthday"><div class="ph has-img" data-slot="6"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Birthday</span><span class="es">Cumpleaños</span></span><h3><span class="en">Kids' party theme cake</span><span class="es">Pastel con tema de fiesta infantil</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
-        <article class="vt-item" data-cat="tres"><div class="ph has-img" data-slot="5"></div><div class="vt-lab"><span class="vt-cat">Tres leches</span><h3><span class="en">Tres leches party cake</span><span class="es">Tres leches para fiesta</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
-        <article class="vt-item" data-cat="quince"><div class="ph" data-slot="3"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Quinceañera · sample</span><span class="es">Quinceañera · muestra</span></span><h3><span class="en">Tiered cake in her colors</span><span class="es">Pastel de pisos con sus colores</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
+        <article class="vt-item" data-cat="wedding"><div class="ph" data-slot="1" data-en="A wedding cake made from a picture" data-es="Un pastel de boda hecho de una foto"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Wedding</span><span class="es">Boda</span></span><h3><span class="en">Matched to the couple's picture</span><span class="es">Igual a la foto de los novios</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
         <article class="vt-item" data-cat="birthday"><div class="ph has-img" data-slot="4"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Birthday</span><span class="es">Cumpleaños</span></span><h3><span class="en">From an inspiration picture</span><span class="es">Como una foto de inspiración</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
+        <article class="vt-item" data-cat="birthday"><div class="ph" data-slot="6" data-en="A kids' party cake" data-es="Un pastel de fiesta infantil"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Birthday</span><span class="es">Cumpleaños</span></span><h3><span class="en">Kids' party theme cake</span><span class="es">Pastel con tema de fiesta infantil</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
+        <article class="vt-item" data-cat="tres"><div class="ph has-img" data-slot="5"></div><div class="vt-lab"><span class="vt-cat">Tres leches</span><h3><span class="en">Tres leches party cake</span><span class="es">Tres leches para fiesta</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
+        <article class="vt-item" data-cat="quince"><div class="ph" data-slot="3" data-en="A tiered quinceañera cake" data-es="Un pastel de quinceañera de pisos"></div><div class="vt-lab"><span class="vt-cat"><span class="en">Quinceañera · sample</span><span class="es">Quinceañera · muestra</span></span><h3><span class="en">Tiered cake in her colors</span><span class="es">Pastel de pisos con sus colores</span></h3><em><span class="en">Ask</span><span class="es">Pregunta</span></em></div></article>
       </div>
     </div>
   </section>
@@ -1654,7 +1657,7 @@ a{color:inherit}
       <div class="vt-big" id="vt-big"></div>
       <div class="vt-lbbar">
         <button type="button" data-lb="prev" aria-label="Previous / Anterior">←</button>
-        <p id="vt-cap"></p>
+        <p id="vt-cap" aria-live="polite"></p>
         <button type="button" data-lb="next" aria-label="Next / Siguiente">→</button>
       </div>
     </div>
@@ -1759,7 +1762,7 @@ a{color:inherit}
   <section class="c-gal">
     <div class="in c-pols">
       <figure style="--r:-4deg"><div class="ph has-img" data-slot="4"></div><figcaption><span class="en">Birthday</span><span class="es">Cumpleaños</span></figcaption></figure>
-      <figure style="--r:3deg"><div class="ph has-img" data-slot="6"></div><figcaption><span class="en">The team</span><span class="es">El equipo</span></figcaption></figure>
+      <figure style="--r:3deg"><div class="ph has-img" data-slot="6"></div><figcaption><span class="en">Our window</span><span class="es">Nuestra ventana</span></figcaption></figure>
       <figure style="--r:-2deg"><div class="ph has-img" data-slot="5"></div><figcaption>Tres leches</figcaption></figure>
       <figure style="--r:4deg"><div class="ph has-img" data-slot="1"></div><figcaption><span class="en">Come see us</span><span class="es">Ven a vernos</span></figcaption></figure>
     </div>
@@ -1907,7 +1910,7 @@ a{color:inherit}
   slots.forEach(s => {
     const n = s.dataset.slot;
     s.setAttribute('role','img');
-    s.insertAdjacentHTML('beforeend', '<span class="ph-l">' + icon + (s.dataset.en ? bi('Photo to add', 'Foto por agregar') : bi('Photo ' + n, 'Foto ' + n)) + '<small>' + bi(slotName(s, 'en'), slotName(s, 'es')) + '</small></span>');
+    s.insertAdjacentHTML('beforeend', '<span class="ph-l">' + icon + (s.dataset.en ? bi('Photo to add', 'Foto por agregar') : bi('Photo ' + n, 'Foto ' + n)) + ' <small>' + bi(slotName(s, 'en'), slotName(s, 'es')) + '</small></span>');
   });
   document.getElementById('photoInput').addEventListener('change', e => {
     const list = [...e.target.files].filter(f => f.type.startsWith('image/')).slice(0, 6).map(f => URL.createObjectURL(f));
@@ -2035,6 +2038,7 @@ a{color:inherit}
       cur = (i + vis.length) % vis.length;
       const it = vis[cur], ph = it.querySelector('.ph'), lab = ph.querySelector('.ph-l');
       big.className = 'ph vt-big' + (ph.classList.contains('has-img') ? ' has-img' : '');
+      big.dataset.slot = ph.dataset.slot; /* the built-in photos are chosen by slot number */
       big.style.backgroundImage = ph.style.backgroundImage || '';
       big.innerHTML = lab ? lab.outerHTML : '';
       cap.innerHTML = it.querySelector('h3').innerHTML;
@@ -2053,13 +2057,21 @@ a{color:inherit}
       if (last && last.focus) last.focus();
     }
     items.forEach(it => {
-      const ph = it.querySelector('.ph'), name = it.querySelector('h3 .en');
+      const ph = it.querySelector('.ph');
       ph.setAttribute('role', 'button');
       ph.setAttribute('tabindex', '0');
-      ph.setAttribute('aria-label', 'Open photo / Abrir foto: ' + (name ? name.textContent : ''));
       ph.addEventListener('click', () => open(it));
       ph.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(it); } });
     });
+    function label(){
+      const l = isEs() ? 'es' : 'en', text = (el, s) => [...el.querySelectorAll(s)].map(x => x.textContent).join(' ');
+      items.forEach(it => {
+        const ph = it.querySelector('.ph'), want = ph.classList.contains('has-img') ? '' : '. ' + text(ph, '.ph-l .' + l);
+        ph.setAttribute('aria-label', (l === 'es' ? 'Abrir foto: ' : 'Open photo: ') + text(it, 'h3 .' + l) + want);
+      });
+    }
+    onLang(label); label();
+    document.getElementById('photoInput').addEventListener('change', label);
     lb.addEventListener('click', e => {
       const b = e.target.closest('[data-lb]');
       if (e.target === lb || (b && b.dataset.lb === 'close')) return close();
