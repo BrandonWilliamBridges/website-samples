@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cypress Tailor &amp; Alterations</title>
+<title>Cypress Tailor &amp; Alterations · Website sample</title>
 <meta name="description" content="Cypress Tailor &amp; Alterations at 11322 Huffmeister Rd, Houston, TX 77065. Alterations, hems and repairs. Open Monday to Friday 10 AM to 6 PM and Saturday 10 AM to 4 PM. Call (281) 955-8351.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,10 +33,11 @@ a{color:inherit}
 .seg{display:flex;border:1px solid #4a453e;border-radius:8px;overflow:hidden}
 .seg button{appearance:none;border:0;background:transparent;color:#d8d3ca;font:700 13px var(--sh-font);padding:7px 10px;cursor:pointer}
 .seg button[aria-pressed="true"]{background:#fff;color:#1c1b19}
-.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid #4a453e;border-radius:8px;padding:7px 10px;font:700 13px var(--sh-font);cursor:pointer;white-space:nowrap}
+.btn{position:relative;display:inline-flex;align-items:center;gap:6px;border:1px solid #4a453e;border-radius:8px;padding:7px 10px;font:700 13px var(--sh-font);cursor:pointer;white-space:nowrap}
 #photoInput{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.btn:has(+#photoInput:focus-visible){outline:3px solid #fff;outline-offset:2px}
 .ribbon{background:var(--sh-acc);color:#fff;text-align:center;font:700 13px var(--sh-font);padding:6px 16px}
-@media (max-width:760px){.bar .wrap{flex-wrap:wrap;padding:8px 12px;gap:8px}.brand{flex:1}.tabs{order:3;flex-basis:100%}.btn .lbl{display:none}}
+@media (max-width:760px){.bar .wrap{flex-wrap:wrap;padding:8px 12px;gap:8px}.brand{flex:1}.tabs{order:3;flex-basis:100%}.btn .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 
 /* start page */
 .home{padding:32px 16px 64px}
@@ -69,7 +70,7 @@ a{color:inherit}
 .st{font-size:14px;color:var(--sh-mut)}
 .how{margin:16px 0 0;font-size:14px}
 .chooser h2{font:800 28px Fraunces,Georgia,serif;margin:0 0 16px}
-.chooser.locked .cards{opacity:.55}
+.chooser.locked .card .sw{opacity:.55}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--sh-line);border-radius:16px;overflow:hidden;text-decoration:none;transition:transform .15s}
 .card:hover{transform:translateY(-2px)}
@@ -703,7 +704,7 @@ a{color:inherit}
     <input id="photoInput" type="file" accept="image/*" multiple>
   </div>
 </div></header>
-<div class="ribbon"><span class="en">Free sample. Not live yet.</span><span class="es">Muestra gratis. Todavía no está en línea.</span></div>
+<aside class="ribbon" aria-label="Sample / Muestra"><span class="en">Free sample. Not live yet.</span><span class="es">Muestra gratis. Todavía no está en línea.</span></aside>
 <main>
 <section class="view" id="v-home">
   <div class="wrap home">
@@ -728,7 +729,7 @@ a{color:inherit}
       <ul class="looks"><li><b class="n">1</b><span class="en"><b>Cinta.</b> A tailor's tape measure you can slide to read inches and centimeters.</span><span class="es"><b>Cinta.</b> Una cinta métrica de sastre que se desliza para leer pulgadas y centímetros.</span></li><li><b class="n">2</b><span class="en"><b>Patrón.</b> A sewing pattern on tissue paper; tap a pattern piece to read each service.</span><span class="es"><b>Patrón.</b> Un patrón de costura en papel de china; toquen una pieza para leer cada servicio.</span></li><li><b class="n">3</b><span class="en"><b>Hilos.</b> Thread spools that change the color of the whole page.</span><span class="es"><b>Hilos.</b> Carretes de hilo que cambian el color de toda la página.</span></li><li><b class="n">4</b><span class="en"><b>Bastilla.</b> Denim and orange stitching, with a before-and-after hem slider.</span><span class="es"><b>Bastilla.</b> Mezclilla y pespunte naranja, con un deslizador de bastilla de antes y después.</span></li><li><b class="n">5</b><span class="en"><b>Maniquí.</b> A dress form with pins to tap, for dresses and bridesmaid dresses.</span><span class="es"><b>Maniquí.</b> Un maniquí con alfileres para tocar, para vestidos y vestidos de dama de honor.</span></li><li><b class="n">6</b><span class="en"><b>Ticket.</b> A clean claim ticket that shows live if you're open right now.</span><span class="es"><b>Ticket.</b> Un ticket de entrega limpio que muestra en vivo si están abiertos ahorita.</span></li></ul>
       <form class="notes" id="notesForm" novalidate>
         <h3><span class="en">Your notes</span><span class="es">Sus notas</span></h3>
-        <p><span class="en">Which design do you like? What would you change? Press Send and your notes go to Brandon as a text message. Spanish is welcome.</span><span class="es">¿Qué diseño les gusta? ¿Qué cambiarían? Toquen Enviar y sus notas le llegan a Brandon como mensaje de texto. Pueden escribir en español.</span></p>
+        <p><span class="en">Which design do you like? What would you change? Press Send and your messaging app opens with your notes written out, ready to text to Brandon. Spanish is welcome.</span><span class="es">¿Qué diseño les gusta? ¿Qué cambiarían? Toquen Enviar y se abre su app de mensajes con sus notas ya escritas, listas para mandárselas a Brandon. Pueden escribir en español.</span></p>
         <label><span class="en">Your name</span><span class="es">Su nombre</span><input id="noteName" type="text" autocomplete="name" maxlength="120"></label>
         <label><span class="en">Notes</span><span class="es">Notas</span><textarea id="noteText" maxlength="5000"></textarea></label>
         <div class="row"><button type="submit"><span class="en">Send</span><span class="es">Enviar</span></button><span class="st" id="noteStatus" aria-live="polite"></span></div>
@@ -1410,10 +1411,14 @@ a{color:inherit}
   const bi = (en, es) => '<span class="en">' + en + '</span><span class="es">' + es + '</span>';
   const esc = v => String(v == null ? '' : v).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+  /* a photo box is described by its slot, or by its own data-en / data-es when it waits for a specific photo */
+  function slotName(s, l){ return s.dataset[l] || CFG.slots[s.dataset.slot][l === 'es' ? 1 : 0]; }
+
   /* language */
   function setLang(l, chosen){
     root.dataset.lang = l; root.lang = l;
     document.querySelectorAll('button[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l && (chosen || !!b.closest('.seg')))));
+    document.querySelectorAll('.ph[data-slot]').forEach(s => s.setAttribute('aria-label', CFG.name + ': ' + slotName(s, l)));
     if (chosen){ store.set(CFG.store, l); document.getElementById('chooser').classList.remove('locked'); }
   }
   const saved = store.get(CFG.store);
@@ -1428,6 +1433,7 @@ a{color:inherit}
   let lastDesign = '';
   function show(name){
     if (!views.includes(name)) name = 'home';
+    if (name !== 'home') lastDesign = name;
     views.forEach(v => { document.getElementById('v-' + v).hidden = v !== name });
     document.querySelectorAll('.tab').forEach(t => t.dataset.go === name ? t.setAttribute('aria-current','page') : t.removeAttribute('aria-current'));
     const cur = document.querySelector('.tab[aria-current]');
@@ -1435,18 +1441,18 @@ a{color:inherit}
     window.scrollTo(0, 0);
   }
   function go(name){
-    if (name !== 'home'){ lastDesign = name; if (!store.get(CFG.store)) setLang(root.dataset.lang, true); }
-    try{ history.replaceState(null, '', name === 'home' ? location.pathname : '#' + name) }catch(e){}
+    if (name !== 'home' && !store.get(CFG.store)) setLang(root.dataset.lang, true);
+    try{ if (name !== hashView()) history.pushState(null, '', name === 'home' ? location.pathname : '#' + name) }catch(e){}
     show(name);
   }
+  function hashView(){ const v = location.hash.slice(1); return views.includes(v) ? v : 'home'; }
+  window.addEventListener('popstate', () => show(hashView()));
   document.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', e => { e.preventDefault(); go(el.dataset.go) }));
   document.querySelectorAll('[data-scroll]').forEach(a => a.addEventListener('click', e => {
     const t = document.getElementById(a.getAttribute('href').slice(1));
     if (t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth', block:'start'}) }
   }));
-  const h = (location.hash || '').slice(1);
-  show(h || 'home');
-  if (views.includes(h) && h !== 'home') lastDesign = h;
+  show(hashView());
 
   /* notes to Brandon: this copy has no server, so hand the note to the phone's messaging app */
   const nf = document.getElementById('notesForm');
@@ -1477,10 +1483,9 @@ a{color:inherit}
   const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 17l-5-5-8 8"/></svg>';
   const slots = document.querySelectorAll('.ph[data-slot]');
   slots.forEach(s => {
-    const n = s.dataset.slot, lab = CFG.slots[n];
+    const n = s.dataset.slot;
     s.setAttribute('role','img');
-    s.setAttribute('aria-label', CFG.name + ': ' + lab[0]);
-    s.insertAdjacentHTML('beforeend', '<span class="ph-l">' + icon + bi('Photo ' + n, 'Foto ' + n) + '<small>' + bi(lab[0], lab[1]) + '</small></span>');
+    s.insertAdjacentHTML('beforeend', '<span class="ph-l">' + icon + (s.dataset.en ? bi('Photo to add', 'Foto por agregar') : bi('Photo ' + n, 'Foto ' + n)) + '<small>' + bi(slotName(s, 'en'), slotName(s, 'es')) + '</small></span>');
   });
   document.getElementById('photoInput').addEventListener('change', e => {
     const list = [...e.target.files].filter(f => f.type.startsWith('image/')).slice(0, 6).map(f => URL.createObjectURL(f));
