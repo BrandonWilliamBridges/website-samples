@@ -24,7 +24,7 @@
 .xw-in{max-width:1080px;margin:0 auto;border:2px solid currentColor;border-radius:18px;padding:clamp(20px,4vw,36px);background:color-mix(in srgb,currentColor 5%,transparent)}
 .xw h2{margin:0 0 .3em;font-size:clamp(26px,4.4vw,40px);line-height:1.1}
 .xw-lead{margin:0 0 18px;opacity:.85;max-width:60ch}
-.xw-list{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:10px}
+.xw-list{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,max(180px,30%)),1fr));gap:10px}
 .xw-list li{border:1.5px solid color-mix(in srgb,currentColor 35%,transparent);border-radius:12px;padding:12px 14px;font-size:17px;line-height:1.25}
 .xw-row{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
 .xw-row p{margin:0}
@@ -95,7 +95,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .how{margin:16px 0 0;font-size:14px}
 .chooser h2{font:800 28px var(--sh-f);margin:0 0 16px}
 .chooser.locked .card .sw{opacity:.55}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:16px}
 .card{display:block;background:#fff;border:1px solid var(--sh-line);border-radius:16px;overflow:hidden;text-decoration:none;transition:transform .15s}
 .card:hover{transform:translateY(-2px)}
 .card .sw{height:150px;position:relative;overflow:hidden;border-bottom:1px solid var(--sh-line)}
@@ -131,7 +131,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 :where(.dv) .frm{display:grid;gap:12px}
 :where(.dv) .frm label{display:grid;gap:4px;font-weight:600;font-size:14px}
 :where(.dv) .frm input,:where(.dv) .frm textarea{font:inherit;font-size:16px;padding:11px 12px;width:100%;min-width:0;border-radius:inherit;background:#fff;color:#222}
-:where(.dv) .frm button{appearance:none;cursor:pointer;font:inherit}
+:where(.dv) .frm button{appearance:none;cursor:pointer;font:inherit;text-wrap:balance}
 :where(.dv) .fst{margin:0;font-size:14px}
 :where(.dv) .fst q{font-style:italic}
 :where(.dv) .faq details{padding:14px 0}
@@ -171,7 +171,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .g-lede{max-width:50ch;margin:12px auto 0;color:#3d4a78}
 .g-note{font-size:13px;font-style:italic;color:#6b7499;margin-top:8px}
 .g-strings{display:flex;justify-content:center;gap:clamp(4px,2vw,28px);flex-wrap:wrap;margin-top:28px}
-.g-bal{appearance:none;background:none;border:0;padding:0;cursor:pointer;width:clamp(96px,16vw,150px);display:grid;justify-items:center;color:var(--ink);animation:gbob 4.5s ease-in-out infinite;transform-origin:50% 100%}
+.g-bal{appearance:none;background:none;border:0;padding:0;cursor:pointer;width:clamp(96px,16vw,150px);display:grid;grid-template-columns:100%;align-content:start;justify-items:center;color:var(--ink);animation:gbob 4.5s ease-in-out infinite;transform-origin:50% 100%}
 .g-bal:nth-child(2){animation-delay:-1.2s;animation-duration:5.2s}.g-bal:nth-child(3){animation-delay:-2.1s}.g-bal:nth-child(4){animation-delay:-.6s;animation-duration:5.6s}.g-bal:nth-child(5){animation-delay:-3s}
 @keyframes gbob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
 .g-bal svg{width:100%;height:auto;transition:transform .2s}
@@ -238,11 +238,13 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
   .g-panel{grid-template-columns:1fr}
   .g-faq .faq{padding-left:22px}
   .g-bal{width:30%}
+  .g-tagc{padding:4px clamp(5px,2.4vw,10px);font-size:clamp(13px,3.8vw,15px)}
   .g-steps,.g-vgrid{grid-template-columns:1fr}
   .g-visit .in{grid-template-columns:1fr}.g-land{max-width:200px;width:100%;margin:0 auto}
   .g-blobs .b1,.g-blobs .b2{grid-column:span 6;min-height:240px}
   .g-blobs .b3,.g-blobs .b4,.g-blobs .b5{grid-column:span 3}.g-blobs .b5{grid-column:2/span 4}
   .g-sky{padding:40px 0 100px}
+  .g-kick{padding:6px 14px;font-size:clamp(11.5px,3.3vw,14px);text-wrap:balance}
 }
 
 /* ================= 2 · EL TALLER: cake workshop ================= */
@@ -274,6 +276,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .t-head p{flex:1 1 320px;font-size:15px}
 .t-n{display:inline-grid;place-items:center;min-width:40px;height:32px;padding:0 6px;background:var(--tom);color:#fff;font-size:14px;font-weight:600;border-radius:3px;letter-spacing:.04em;transform:translateY(-6px)}
 .t-build{padding:64px 0;background:var(--paper);border-bottom:3px solid var(--ink)}
+#t-build{field-sizing:content}
 .t-bench{display:grid;grid-template-columns:1fr 1.05fr;grid-template-areas:"ctrl prev" "ctrl out";grid-template-rows:auto 1fr;gap:16px 28px;align-items:start}
 .t-ctrl{grid-area:ctrl}.t-prev{grid-area:prev}.t-out{grid-area:out}
 .t-ctrl{display:grid;gap:16px}
@@ -604,12 +607,12 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .vt-lbbar{display:flex;align-items:center;gap:12px}
 .vt-lbbar p{flex:1;text-align:center;font:700 18px Syne,sans-serif;color:#fff}
 .vt-lbbar button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--glass);background:transparent;color:var(--glass);font-size:20px;cursor:pointer}
+@media (max-width:1000px){.vt-lab{grid-template-columns:1fr}.vt-lab em{justify-self:start}}
 @media (max-width:860px){.vt-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 18px}.vt-item::after{left:-13px;right:-13px}}
 @media (max-width:760px){
   .vt-topg,.vt-bandg,.vt-steps,.vt-vg{grid-template-columns:1fr}
   .vt-bar{top:100px}
   .vt-ophoto .ph{min-height:260px}
-  .vt-lab{grid-template-columns:1fr}.vt-lab em{justify-self:start}
   .vt-lab h3{font-size:clamp(13px,4.1vw,16px)}
   .vt-item{padding:0}
   .vt-chips button{padding:7px 12px;font-size:13px}
@@ -987,7 +990,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
         <label><span class="en">Party date</span><span class="es">Fecha de la fiesta</span><input name="date" type="date"></label>
         <label><span class="en">How many people?</span><span class="es">¿Para cuántas personas?</span><input name="people" type="number" min="1" inputmode="numeric"></label>
         <label><span class="en">Describe your cake</span><span class="es">Describe tu pastel</span><textarea name="idea" rows="3"></textarea></label>
-        <button type="submit"><span class="en">Send request</span><span class="es">Enviar pedido</span></button>
+        <button type="submit"><span class="en">Send request (preview)</span><span class="es">Enviar pedido (vista previa)</span></button>
         <p class="fst" aria-live="polite"></p>
       </form>
       <div class="g-side">
@@ -1176,13 +1179,13 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
         <div class="ph has-img" data-slot="1"></div>
       </div>
       <form class="frm t-form" data-form novalidate>
-        <label><span class="en">From the workshop</span><span class="es">Del taller</span><textarea name="build" id="t-build" rows="3" readonly></textarea></label>
+        <label><span class="en">From the workshop</span><span class="es">Del taller</span><textarea name="build" id="t-build" rows="5" readonly></textarea></label>
         <label><span class="en">Your name</span><span class="es">Tu nombre</span><input name="name" type="text" autocomplete="name"></label>
         <label><span class="en">Your phone</span><span class="es">Tu teléfono</span><input name="phone" type="tel" autocomplete="tel"></label>
         <label><span class="en">Date you need it</span><span class="es">Fecha en que lo necesitas</span><input name="date" type="date"></label>
         <label><span class="en">How many people?</span><span class="es">¿Para cuántas personas?</span><input name="people" type="number" min="1" inputmode="numeric"></label>
         <label><span class="en">Anything else?</span><span class="es">¿Algo más?</span><textarea name="notes" rows="3"></textarea></label>
-        <button type="submit"><span class="en">Send to the bakery</span><span class="es">Mandar a la pastelería</span></button>
+        <button type="submit"><span class="en">Send to the bakery (preview)</span><span class="es">Mandar a la pastelería (vista previa)</span></button>
         <p class="fst" aria-live="polite"></p>
       </form>
     </div>
@@ -1341,7 +1344,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
           <label><span class="en">Guests</span><span class="es">Invitados</span><input name="guests" type="number" min="1" inputmode="numeric"></label>
         </div>
         <label><span class="en">Tell us about your day</span><span class="es">Cuéntanos de tu día</span><textarea name="about" rows="4"></textarea></label>
-        <button type="submit"><span class="en">Send inquiry</span><span class="es">Enviar consulta</span></button>
+        <button type="submit"><span class="en">Send inquiry (preview)</span><span class="es">Enviar consulta (vista previa)</span></button>
         <p class="fst" aria-live="polite"></p>
       </form>
     </div>
@@ -1507,7 +1510,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
         <label><span class="en">Date</span><span class="es">Fecha</span><input name="date" type="date"></label>
         <label><span class="en">How many people?</span><span class="es">¿Para cuántas personas?</span><input name="people" type="number" min="1" inputmode="numeric"></label>
         <label><span class="en">Flavor or idea</span><span class="es">Sabor o idea</span><textarea name="idea" rows="3"></textarea></label>
-        <button type="submit"><span class="en">Send request</span><span class="es">Enviar pedido</span></button>
+        <button type="submit"><span class="en">Send request (preview)</span><span class="es">Enviar pedido (vista previa)</span></button>
         <p class="fst" aria-live="polite"></p>
       </form>
       <div class="l-visit">
@@ -1634,7 +1637,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
         <label><span class="en">Your phone</span><span class="es">Tu teléfono</span><input name="phone" type="tel" autocomplete="tel"></label>
         <label><span class="en">Date</span><span class="es">Fecha</span><input name="date" type="date"></label>
         <label><span class="en">Which cake caught your eye?</span><span class="es">¿Qué pastel te gustó?</span><textarea name="idea" rows="3"></textarea></label>
-        <button type="submit"><span class="en">Send request</span><span class="es">Enviar pedido</span></button>
+        <button type="submit"><span class="en">Send request (preview)</span><span class="es">Enviar pedido (vista previa)</span></button>
         <p class="fst" aria-live="polite"></p>
       </form>
     </div>
@@ -1816,7 +1819,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
         <label><span class="en">Party date</span><span class="es">Fecha de la fiesta</span><input name="date" type="date"></label>
         <label><span class="en">Name and age on the cake</span><span class="es">Nombre y edad en el pastel</span><input name="who" type="text"></label>
         <label><span class="en">Theme, colors, guests</span><span class="es">Tema, colores, invitados</span><textarea name="idea" rows="3"></textarea></label>
-        <button type="submit"><span class="en">Send request</span><span class="es">Enviar pedido</span></button>
+        <button type="submit"><span class="en">Send request (preview)</span><span class="es">Enviar pedido (vista previa)</span></button>
         <p class="fst" aria-live="polite"></p>
       </form>
     </div>
@@ -1882,7 +1885,8 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
     show(name);
   }
   function hashView(){ const v = location.hash.slice(1); return views.includes(v) ? v : 'home'; }
-  window.addEventListener('popstate', () => show(hashView()));
+  /* the photo viewer adds a history step inside one design, so only switch when the design really changes */
+  window.addEventListener('popstate', () => { const v = hashView(); if (document.getElementById('v-' + v).hidden) show(v); });
   document.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', e => { e.preventDefault(); go(el.dataset.go) }));
   document.querySelectorAll('[data-scroll]').forEach(a => a.addEventListener('click', e => {
     const t = document.getElementById(a.getAttribute('href').slice(1));
@@ -2044,7 +2048,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
     filter('all');
 
     const lb = document.getElementById('vt-lb'), big = document.getElementById('vt-big'), cap = document.getElementById('vt-cap');
-    let vis = [], cur = 0, last = null;
+    let vis = [], cur = 0, last = null, step = false; /* step: this photo added a history step, so Back closes it */
     function show(i){
       cur = (i + vis.length) % vis.length;
       const it = vis[cur], ph = it.querySelector('.ph'), lab = ph.querySelector('.ph-l');
@@ -2060,13 +2064,18 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
       show(Math.max(0, vis.indexOf(it)));
       lb.hidden = false;
       document.body.style.overflow = 'hidden';
+      try{ history.pushState(null, ''); step = true; }catch(e){}
       lb.querySelector('.vt-x').focus();
     }
-    function close(){
+    function close(byBack){
+      if (lb.hidden) return;
       lb.hidden = true;
       document.body.style.overflow = '';
-      if (last && last.focus) last.focus();
+      if (last && last.focus) last.focus({preventScroll:true});
+      if (step && byBack !== true) history.back();
+      step = false;
     }
+    window.addEventListener('popstate', () => close(true));
     items.forEach(it => {
       const ph = it.querySelector('.ph');
       ph.setAttribute('role', 'button');
