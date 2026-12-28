@@ -181,7 +181,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .a-list .mi-p{white-space:nowrap;color:#bb3e24;font-weight:800}
 .a-list.big .mi-n{font-size:18px}
 .a-tip{margin:16px 0 0;font-size:15px;font-style:italic;color:var(--plum2)}
-.a-grps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:6px 24px}
+.a-grps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(180px,40%)),1fr));gap:6px 24px}
 .a-grp h4{font-size:21px;color:var(--coral);margin-top:10px}
 .a-gs{margin:0;font-size:13px;color:var(--plum2)}
 .a-story{background:var(--plum);color:#fff1e2}
@@ -405,7 +405,8 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .c-foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .c-foot a{color:var(--corn)}
 @media (max-width:900px){.c-discs{--n:3}}
-@media (min-width:901px){.c-cols{grid-template-columns:repeat(6,1fr)}.c-col{grid-column:span 2}.c-col:nth-child(n+4){grid-column:span 3}}
+@media (min-width:860px){.c-cols{grid-template-columns:repeat(6,1fr)}.c-col{grid-column:span 2}.c-col:nth-child(n+4){grid-column:span 3}}
+@media (max-width:859px){.c-col:last-child{grid-column:1/-1}}
 @media (max-width:760px){.c-hero-in,.c-two,.c-faq{grid-template-columns:1fr}.c-steps,.c-wgrid{grid-template-columns:1fr}.c-steps li+li::before{content:"↓";left:22px;top:-36px}.c-discs{--n:2}.c-pics{grid-template-columns:1fr 1fr}.c-o2{grid-row:auto}.c-o3{grid-column:1/-1;width:60%}.c-dl{grid-template-columns:1fr}}
 
 /* ================= 4 · CALDO ================= */
@@ -550,7 +551,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .g-list .mi-n::after{content:"";flex:1 1 30px;border-bottom:2px dotted rgba(242,240,230,.4);min-width:20px}
 .g-list small{order:3;flex-basis:100%;font-size:16px;color:#cfd8d2}
 .g-list .mi-p{white-space:nowrap;color:var(--cy)}
-.g-pola{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.g-pola{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding-left:16px;padding-right:16px}
 .g-pf{margin:0;background:#fff;padding:10px 10px 34px;box-shadow:0 10px 20px rgba(42,29,18,.2);position:relative;transform:rotate(-2.5deg)}
 .g-pf:nth-child(even){transform:rotate(2deg);margin-top:20px}
 .g-pf::before{content:"";position:absolute;top:-12px;left:50%;width:70px;height:24px;margin-left:-35px;background:rgba(243,215,122,.7);transform:rotate(-4deg)}
