@@ -30,7 +30,8 @@
 .xm-l{list-style:none;margin:0;padding:0}
 .xm-l li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:8px 0;border-bottom:1px dashed color-mix(in srgb,currentColor 28%,transparent)}
 .xm-l li small{display:block;font-size:13px;opacity:.72;margin-top:2px}
-.xm-l .p{white-space:nowrap;font-variant-numeric:tabular-nums}
+.xm-l .p{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.xm-l .p span{white-space:normal}
 .xm-add li{padding:5px 0;font-size:15px}
 .xm-tue{margin-top:26px;padding:16px 20px;border:2px solid currentColor;border-radius:var(--rad,12px);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
 .xm-tue strong{font-size:32px;line-height:1}
@@ -55,6 +56,7 @@
 .p-total{display:flex;justify-content:space-between;gap:12px;margin:10px 0 0;font-weight:600}
 .t-d h3 small{font-size:.6em;opacity:.8;margin-left:6px}
 @media (max-width:760px){.xm-bhead,.xm-bf{grid-template-columns:1fr}.xm-ph{min-height:220px}}
+@media (min-width:900px){.xm-full{grid-template-columns:1fr 2.5fr;column-gap:40px}.xm-full .xm-wide{grid-column:auto}.xm-full .xm-wide .xm-l{columns:2;column-gap:32px}.xm-full .xm-wide li{break-inside:avoid}}
 *,*::before,*::after{box-sizing:border-box}
 :root{--sh-bg:#f5f3ee;--sh-fg:#1c1b19;--sh-mut:#67625a;--sh-line:#e0dbd1;--sh-acc:#b4441c;--sh-font:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
 :root[data-lang="en"] .es{display:none!important}
@@ -102,7 +104,7 @@ a{color:inherit}
 .memo h3.mh{font:800 15px var(--sh-font);letter-spacing:.06em;text-transform:uppercase;color:var(--sh-mut);margin:18px 0 8px}
 .memo ol{padding-left:20px;margin:0 0 20px}
 .memo li{margin:6px 0}
-.memo .looks{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px 18px;margin:0 0 20px}
+.memo .looks{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:8px 18px;margin:0 0 20px}
 .memo .looks li{margin:0;font-size:15px;padding-left:34px;position:relative}
 .memo .looks li b.n{position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--sh-fg);color:#fff;display:grid;place-items:center;font-size:12px}
 .notes{border-top:1px solid var(--sh-line);padding-top:16px;display:grid;gap:10px}
@@ -118,7 +120,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .how{margin:16px 0 0;font-size:14px}
 .chooser h2{font:800 28px Fraunces,Georgia,serif;margin:0 0 16px}
 .chooser.locked .card .sw{opacity:.55}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:16px}
 .card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--sh-line);border-radius:16px;overflow:hidden;text-decoration:none;transition:transform .15s}
 .card:hover{transform:translateY(-2px)}
 .card .sw{height:150px;display:block;border-bottom:1px solid var(--sh-line);overflow:hidden}
@@ -176,7 +178,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .m-rule{height:1px;background:var(--line);margin:18px 0}
 .m-left{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
 .m-left > span{background:var(--night);border:1px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center}
-.m-left b{display:block;font:700 clamp(30px,5vw,44px)/1 "JetBrains Mono",monospace;color:var(--lime);text-shadow:0 0 16px rgba(198,255,61,.5);font-variant-numeric:tabular-nums}
+.m-left b{display:block;font:700 30px/1 "JetBrains Mono",monospace;font-size:clamp(26px,15cqi,44px);color:var(--lime);text-shadow:0 0 16px rgba(198,255,61,.5);font-variant-numeric:tabular-nums}
 .m-left small{display:block;margin-top:6px;font:600 11px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
 .m-msg{margin:16px 0 0;font-size:15px;color:#c9d4ff}
 .m-msg.late{color:var(--lime)}
@@ -266,6 +268,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .h-cta{display:flex;flex-wrap:wrap;gap:10px}
 .h-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--grn);color:#fff;font:800 16px Overpass,sans-serif;padding:12px 20px;border-radius:10px;box-shadow:inset 0 0 0 2px #fff,0 0 0 2px var(--grn)}
 .h-btn.w{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.h-btn[href^="tel:"]{gap:0}
 .h-btn.sm{font-size:14px;padding:8px 14px;margin-top:8px}
 .h-sec{padding:72px 0}
 .h-alt{background:var(--conc2)}
@@ -299,8 +302,9 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .h-card p{margin:0;font-weight:700;font-size:18px}
 .h-card a{color:var(--grn)}
 .h-card .h-btn{color:#fff}
+.h-card .xm-cater{margin-top:0}
 .h-warn{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.h-warn li{display:grid;justify-items:center;text-align:center;gap:8px}
+.h-warn li{display:grid;justify-items:center;align-content:start;text-align:center;gap:8px}
 .h-dia{width:110px;height:110px;display:grid;place-items:center;margin:12px 0 16px;background:var(--yel);border:4px solid var(--ink);border-radius:12px;transform:rotate(45deg);box-shadow:0 0 0 4px var(--yel)}
 .h-dia svg{width:46px;height:46px;transform:rotate(-45deg);fill:var(--ink)}
 .h-warn h3{font-size:24px;text-transform:uppercase}
@@ -315,6 +319,8 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .h-bb .ph{width:100%;min-height:0;aspect-ratio:16/10;border-radius:4px;border:6px solid var(--asph)}
 .h-bb.big{grid-row:span 2}
 .h-bb.big .ph{aspect-ratio:4/3}
+.h-bb.wide{grid-column:span 2}
+.h-bb.wide .ph{aspect-ratio:3/1}
 .h-legs{width:60%;height:30px;background:linear-gradient(90deg,var(--asph) 0 10px,transparent 10px calc(100% - 10px),var(--asph) calc(100% - 10px))}
 .h-faq details{background:#fff;border:3px solid var(--ink);border-radius:10px;margin-bottom:10px;padding:0}
 .h-faq summary{cursor:pointer;font-weight:800;font-size:18px;padding:14px 18px;list-style:none}
@@ -334,7 +340,8 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
   .h-info{grid-template-columns:1fr 1fr}
   .h-warn{grid-template-columns:1fr}
   .h-bbs{grid-template-columns:1fr 1fr}
-  .h-bb.big{grid-column:1/-1;grid-row:auto}
+  .h-bb.big,.h-bb.wide{grid-column:1/-1;grid-row:auto}
+  .h-bb.wide .ph{aspect-ratio:16/9}
   .h-sec{padding:52px 0}
   .h-guide{padding:22px 20px 0}.h-tab{margin:12px -20px 0;padding:12px 20px}
 }
@@ -515,12 +522,14 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 }
 @media (max-width:560px){
   .l-tabla{grid-template-columns:1fr 1fr;gap:10px;padding:10px}
+  .l-card:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}
   .l-photos{grid-template-columns:1fr 1fr}
   .l-front{padding:8px}.l-back{padding:10px;gap:4px}
   .l-dl{grid-template-columns:1fr}
   .l-tap{display:none}
 }
 @media (max-width:380px){.l-mini{width:108px}.l-bd{font-size:12px}}
+@media (max-width:350px){.l-inner{aspect-ratio:3/4.7}}
 
 /* ================= 5 · PÍDELO ================= */
 .dp{--bg:#eef1f8;--app:#fff;--blue:#2448ff;--blue2:#e7ecff;--sun:#ffd23f;--ink:#0f1222;--mut:#646a82;--line:#e4e7f0;--rad:18px;
@@ -533,7 +542,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .p-pitch h1{font-size:clamp(44px,6vw,76px);font-weight:800}
 .p-pitch h1 em{font-style:normal;color:var(--blue)}
 .p-lede{margin:0;font-size:18px;color:var(--mut);max-width:44ch}
-.p-facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.p-facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .p-facts li{background:var(--app);border-radius:16px;padding:14px;box-shadow:0 1px 0 var(--line)}
 .p-facts b{display:block;font-size:20px;font-weight:800}
 .p-facts span{font-size:13px;color:var(--mut)}
@@ -608,6 +617,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .p-tabs a[aria-current="true"]{color:var(--blue)}
 .p-tabs em{position:absolute;top:0;left:calc(50% + 6px);font-style:normal;background:#d93025;color:#fff;font-size:10px;min-width:18px;height:18px;border-radius:999px;display:grid;place-items:center;padding:0 5px}
 .p-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:60;background:var(--ink);color:#fff;font-weight:600;font-size:14px;padding:12px 16px;border-radius:14px;max-width:min(360px,calc(100vw - 32px));box-shadow:0 10px 30px rgba(0,0,0,.25)}
+@media (max-width:1100px){.p-facts{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){
   .p-stage{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:24px}
   .p-pitch{position:static}
@@ -618,7 +628,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
   .p-pitch{padding:0 16px}
   .p-phone{border-radius:0;padding:0;box-shadow:none;background:transparent}
   .p-app{border-radius:0}
-  .p-facts{grid-template-columns:1fr 1fr 1fr}.p-facts li{padding:10px}.p-facts b{font-size:16px}
+  .p-facts li{padding:10px 14px}.p-facts b{font-size:16px}
 }
 
 /* ================= 6 · BARRIO ================= */
@@ -640,6 +650,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .b-by{margin:0 0 16px;font:700 12px "Libre Franklin",sans-serif;letter-spacing:.12em;text-transform:uppercase;border-top:1px solid var(--hair);padding-top:8px}
 .b-fig{margin:0 0 18px}
 .b-fig .ph{min-height:0;aspect-ratio:16/9;border-radius:0;filter:grayscale(1) contrast(1.1)}
+.db .xm-ph{filter:grayscale(1) contrast(1.1)}
 .b-fig .ph::after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(0,0,0,.18) 1px,transparent 1.3px) 0 0/4px 4px;pointer-events:none}
 .b-fig figcaption{font:italic 400 14px "Libre Caslon Text",serif;color:var(--gray);border-bottom:1px solid var(--hair);padding:6px 0}
 .b-cols{column-count:2;column-gap:28px;column-rule:1px solid var(--hair)}
@@ -679,11 +690,11 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 .b-notice ol{margin:0;padding-left:22px;display:grid;gap:10px}
 .b-notice a{color:var(--grn);font-weight:700}
 .b-fig.tall .ph{aspect-ratio:4/5}
-.b-pics{display:grid;grid-template-columns:2fr 1fr 1fr;gap:18px}
-.b-pics .b-fig.w{grid-row:span 2}
-.b-pics .b-fig.w .ph{aspect-ratio:auto;height:calc(100% - 40px);min-height:300px}
-.b-pics .b-fig:not(.w) .ph{aspect-ratio:4/3}
+.b-pics{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.b-pics .b-fig{margin:0}
+.b-pics .ph{aspect-ratio:4/5}
 .b-split2{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;column-rule:1px solid var(--rule)}
+.b-split2 .b-shead h2{font-size:clamp(24px,3vw,34px)}
 .b-dir{margin:0}
 .b-dir div{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px dotted var(--gray)}
 .b-dir dt{font:800 12px "Libre Franklin",sans-serif;letter-spacing:.12em;text-transform:uppercase;min-width:92px}
@@ -711,8 +722,6 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
   .b-cols{column-count:1}
   .b-ads{column-count:1}
   .b-pics{grid-template-columns:1fr 1fr}
-  .b-pics .b-fig.w{grid-column:1/-1;grid-row:auto}
-  .b-pics .b-fig.w .ph{height:auto;aspect-ratio:16/10;min-height:0}
   .b-note{text-align:left}
   .b-ears{justify-content:center}
 }
@@ -922,7 +931,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
         <li><b class="n">1</b><span class="en"><b>Medianoche.</b> Night colors and a live clock counting down to midnight.</span><span class="es"><b>Medianoche.</b> Colores de noche y un reloj en vivo que cuenta el tiempo para la medianoche.</span></li>
         <li><b class="n">2</b><span class="en"><b>Huffmeister.</b> Road signs, mile markers and a drawn map of the truck on Huffmeister Rd.</span><span class="es"><b>Huffmeister.</b> Señales de carretera, marcadores de milla y un mapa dibujado de la troca en Huffmeister Rd.</span></li>
         <li><b class="n">3</b><span class="en"><b>El Trompo.</b> Fire colors, a turning trompo and a meat picker you tap.</span><span class="es"><b>El Trompo.</b> Colores de fuego, un trompo que gira y un selector de carnes.</span></li>
-        <li><b class="n">4</b><span class="en"><b>Lotería.</b> A drawn lotería card for every item; tap one to flip it.</span><span class="es"><b>Lotería.</b> Una carta de lotería dibujada por cada platillo; tóquenla para voltearla.</span></li>
+        <li><b class="n">4</b><span class="en"><b>Lotería.</b> Drawn lotería cards for nine things on the menu; tap one to flip it.</span><span class="es"><b>Lotería.</b> Cartas de lotería dibujadas para nueve cosas del menú; toquen una para voltearla.</span></li>
         <li><b class="n">5</b><span class="en"><b>Pídelo.</b> Works like a food app: build an order, then call it in.</span><span class="es"><b>Pídelo.</b> Funciona como app de comida: arma el pedido y llama.</span></li>
         <li><b class="n">6</b><span class="en"><b>Barrio.</b> A neighborhood newspaper with the menu as classified ads.</span><span class="es"><b>Barrio.</b> Un periódico de barrio con el menú como avisos clasificados.</span></li>
       </ul>
@@ -953,7 +962,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
         </a>
         <a class="card" href="#loteria" data-go="loteria">
           <div class="sw"><svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="150" fill="#17676a"/><g transform="translate(70 14) rotate(-8 40 60)"><rect width="80" height="112" rx="6" fill="#f3e7cf" stroke="#1d1a16" stroke-width="2"/><svg x="8" y="16" width="64" height="64" viewBox="0 0 100 100"><use href="#l-torta"/></svg></g><g transform="translate(120 10)"><rect width="80" height="112" rx="6" fill="#f3e7cf" stroke="#1d1a16" stroke-width="2"/><rect x="5" y="5" width="70" height="102" rx="3" fill="none" stroke="#17676a" stroke-width="2"/><text x="10" y="22" font-family="Alfa Slab One,serif" font-size="14" fill="#a8402c">1</text><svg x="8" y="18" width="64" height="64" viewBox="0 0 100 100"><use href="#l-pastor"/></svg><line x1="10" y1="88" x2="70" y2="88" stroke="#1d1a16" stroke-width="1.5"/></g><g transform="translate(170 14) rotate(8 40 60)"><rect width="80" height="112" rx="6" fill="#a8402c" stroke="#1d1a16" stroke-width="2"/><rect x="5" y="5" width="70" height="102" rx="3" fill="none" stroke="#f3e7cf" stroke-width="2"/></g></svg></div>
-          <div class="body"><span class="no"><span class="en">Option 4</span><span class="es">Opción 4</span></span><h3>Lotería</h3><p><span class="en">A numbered lotería card for every menu item, drawn by hand; tap to flip.</span><span class="es">Una carta de lotería numerada por cada platillo, dibujada a mano; tócala para voltearla.</span></p><div class="best"><b><span class="en">Feels:</span><span class="es">Se siente:</span></b> <span class="en">playful, vintage, Mexican</span><span class="es">divertido, clásico, mexicano</span><br><b><span class="en">Best for:</span><span class="es">Ideal para:</span></b> <span class="en">a menu people enjoy browsing</span><span class="es">un menú que da gusto recorrer</span></div></div>
+          <div class="body"><span class="no"><span class="en">Option 4</span><span class="es">Opción 4</span></span><h3>Lotería</h3><p><span class="en">Nine numbered lotería cards from the menu, with drawings; tap to flip.</span><span class="es">Nueve cartas de lotería del menú, numeradas y con dibujos; tócalas para voltearlas.</span></p><div class="best"><b><span class="en">Feels:</span><span class="es">Se siente:</span></b> <span class="en">playful, vintage, Mexican</span><span class="es">divertido, clásico, mexicano</span><br><b><span class="en">Best for:</span><span class="es">Ideal para:</span></b> <span class="en">a menu people enjoy browsing</span><span class="es">un menú que da gusto recorrer</span></div></div>
         </a>
         <a class="card" href="#pidelo" data-go="pidelo">
           <div class="sw"><svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="150" fill="#eef1f8"/><rect x="104" y="8" width="112" height="170" rx="20" fill="#0f1222"/><rect x="110" y="14" width="100" height="160" rx="15" fill="#fff"/><rect x="118" y="24" width="84" height="30" rx="8" fill="#e7ecff"/><g font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="12"><rect x="118" y="64" width="50" height="7" rx="3" fill="#0f1222"/><circle cx="184" cy="68" r="8" fill="#eef1f8"/><circle cx="200" cy="68" r="8" fill="#2448ff"/><rect x="118" y="88" width="42" height="7" rx="3" fill="#0f1222"/><circle cx="184" cy="92" r="8" fill="#eef1f8"/><circle cx="200" cy="92" r="8" fill="#2448ff"/><rect x="118" y="112" width="84" height="22" rx="8" fill="#ffd23f"/></g><path d="M197 68h6M200 65v6M197 92h6M200 89v6M181 68h6M181 92h6" stroke="#fff" stroke-width="2"/><path d="M181 68h6M181 92h6" stroke="#0f1222" stroke-width="2"/></svg></div>
@@ -987,7 +996,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
         </div>
       </div>
       <div class="m-clock" role="group" aria-label="Clock / Reloj">
-        <div class="m-clock-top"><span class="m-dot"></span><span class="en">Your time right now</span><span class="es">Tu hora ahorita</span></div>
+        <div class="m-clock-top"><span class="m-dot"></span><span class="en">Houston time right now</span><span class="es">La hora en Houston</span></div>
         <div class="m-now"><span class="en" data-mn-now="en">--:--</span><span class="es" data-mn-now="es">--:--</span></div>
         <div class="m-rule"></div>
         <div class="m-clock-top"><span class="en">Time until the kitchen closes at midnight</span><span class="es">Tiempo para que cierre la cocina a medianoche</span></div>
@@ -1108,7 +1117,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
       <div class="h-gantry">
         <div class="h-guide">
           <span class="h-top"><span class="en">Northwest Houston</span><span class="es">Noroeste de Houston</span></span>
-          <h1>Taquería El Pepe</h1>
+          <h1>Taquería El&nbsp;Pepe</h1>
           <span class="h-addr">11302 Huffmeister Rd</span>
           <span class="h-arrows" aria-hidden="true"><svg viewBox="0 0 40 48"><path d="M20 2v34M8 26l12 14 12-14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="square"/></svg><svg viewBox="0 0 40 48"><path d="M20 2v34M8 26l12 14 12-14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="square"/></svg></span>
           <span class="h-tab"><span class="en">Open late • until midnight</span><span class="es">Abierto tarde • hasta medianoche</span></span>
@@ -1168,12 +1177,12 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
             <path d="M0 0 C-10-16-30-30-30-52 A30 30 0 0 1 30-52 C30-30 10-16 0 0Z" fill="#ffc72c" stroke="#1d1f22" stroke-width="4"/>
             <g transform="translate(-17 -66)" fill="#1d1f22"><rect x="0" y="6" width="22" height="16" rx="2"/><path d="M22 10h7l5 6v6H22z"/><circle cx="7" cy="25" r="4"/><circle cx="27" cy="25" r="4"/></g>
           </g>
-          <g transform="translate(600 60)">
+          <g transform="translate(262 44)">
             <rect width="250" height="74" rx="10" fill="#00693e" stroke="#fff" stroke-width="3"/>
             <text x="18" y="32" font-family="Overpass, sans-serif" font-weight="800" font-size="24" fill="#fff">Taquería El Pepe</text>
             <text x="18" y="58" font-family="Overpass Mono, monospace" font-weight="700" font-size="17" fill="#ffc72c">11302 HUFFMEISTER</text>
           </g>
-          <path d="M596 104 L578 128" stroke="#00693e" stroke-width="4"/>
+          <path d="M512 100 H530" stroke="#00693e" stroke-width="4"/>
         </svg>
         <figcaption><span class="en">A simple drawing, not to scale. Tap Directions for the real route on Google Maps.</span><span class="es">Un dibujo sencillo, no está a escala. Toca Cómo llegar para ver la ruta real en Google Maps.</span></figcaption>
       </figure>
@@ -1221,9 +1230,9 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
       <div class="h-mh"><div class="h-mile"><span><span class="en">Mile</span><span class="es">Milla</span></span><b>5</b></div><h2 class="h-g"><span class="en">Coming up: the truck</span><span class="es">Ya viene: la troca</span></h2></div>
       <div class="h-bbs">
         <figure class="h-bb big"><div class="ph has-img" data-slot="1"></div><span class="h-legs" aria-hidden="true"></span></figure>
-        <figure class="h-bb"><div class="ph has-img" data-slot="3"></div><span class="h-legs" aria-hidden="true"></span></figure>
         <figure class="h-bb"><div class="ph has-img" data-slot="5"></div><span class="h-legs" aria-hidden="true"></span></figure>
         <figure class="h-bb"><div class="ph has-img" data-slot="2"></div><span class="h-legs" aria-hidden="true"></span></figure>
+        <figure class="h-bb wide"><div class="ph has-img" data-slot="3"></div><span class="h-legs" aria-hidden="true"></span></figure>
       </div>
     </div>
   </section>
@@ -1406,7 +1415,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
 <section class="view dl" id="v-loteria" hidden>
   <div class="ostrip"><div class="wrap">
     <span class="lbl"><span class="en">Option 4</span><span class="es">Opción 4</span></span><span class="nm">Lotería</span>
-    <p><span class="en">Every menu item gets its own lotería card, numbered and drawn, that flips over when you tap it. For a playful look that's still easy to read.</span><span class="es">Cada platillo tiene su propia carta de lotería, numerada y dibujada, que se voltea al tocarla. Para un estilo divertido que se lee fácil.</span></p>
+    <p><span class="en">Nine things from the menu get their own lotería card, numbered and drawn, that flips over when you tap it. The whole menu is listed below them. For a playful look that's still easy to read.</span><span class="es">Nueve cosas del menú tienen su propia carta de lotería, numerada y dibujada, que se voltea al tocarla. Abajo está el menú completo. Para un estilo divertido que se lee fácil.</span></p>
   </div></div>
 
   <header class="l-hero">
@@ -1432,12 +1441,12 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
     <div class="wrap">
       <div class="l-head">
         <h2><span class="en">La tabla: the menu</span><span class="es">La tabla: el menú</span></h2>
-        <p><span class="en">One card for every item. Tap a card to flip it and read what's on it. Tap again to flip it back.</span><span class="es">Una carta por cada platillo. Toca una carta para voltearla y ver qué lleva. Tócala otra vez para regresarla.</span></p>
+        <p><span class="en">Nine cards from the menu. Tap a card to flip it and read what's on it. Tap again to flip it back. The whole menu is below.</span><span class="es">Nueve cartas del menú. Toca una carta para voltearla y ver qué lleva. Tócala otra vez para regresarla. Abajo está el menú completo.</span></p>
         <p class="l-note"><span class="en">Menu and prices typed from the boards at the truck. We'll check every item with you before the site goes live.</span><span class="es">Menú y precios tomados de los letreros de la troca. Revisaremos cada producto con ustedes antes de publicar el sitio.</span></p>
       </div>
       <div class="l-tabla"><button type="button" class="l-card" aria-pressed="false"><span class="l-inner"><span class="l-face l-front"><span class="l-no">1</span><span class="l-tap"><span class="en">Tap</span><span class="es">Toca</span></span><svg class="l-ico" viewBox="0 0 100 100" aria-hidden="true"><use href="#l-pastor"/></svg><span class="l-cap">El Pastor</span></span><span class="l-face l-back"><span class="l-no">1</span><span class="l-bt">El Pastor</span><span class="l-bd"><span class="en">Pastor street taco on a corn tortilla, with onions and cilantro.</span><span class="es">Taco callejero de pastor en tortilla de maíz, con cebolla y cilantro.</span></span><span class="l-bp">$2.75</span></span></span></button><button type="button" class="l-card" aria-pressed="false"><span class="l-inner"><span class="l-face l-front"><span class="l-no">2</span><span class="l-tap"><span class="en">Tap</span><span class="es">Toca</span></span><svg class="l-ico" viewBox="0 0 100 100" aria-hidden="true"><use href="#l-asada"/></svg><span class="l-cap">La Res</span></span><span class="l-face l-back"><span class="l-no">2</span><span class="l-bt">La Res</span><span class="l-bd"><span class="en">Beef street taco on a corn tortilla, with onions and cilantro.</span><span class="es">Taco callejero de res en tortilla de maíz, con cebolla y cilantro.</span></span><span class="l-bp">$2.95</span></span></span></button><button type="button" class="l-card" aria-pressed="false"><span class="l-inner"><span class="l-face l-front"><span class="l-no">3</span><span class="l-tap"><span class="en">Tap</span><span class="es">Toca</span></span><svg class="l-ico" viewBox="0 0 100 100" aria-hidden="true"><use href="#l-pollo"/></svg><span class="l-cap">El Pollo</span></span><span class="l-face l-back"><span class="l-no">3</span><span class="l-bt">El Pollo</span><span class="l-bd"><span class="en">Chicken street taco on a corn tortilla, with onions and cilantro.</span><span class="es">Taco callejero de pollo en tortilla de maíz, con cebolla y cilantro.</span></span><span class="l-bp">$2.75</span></span></span></button><button type="button" class="l-card" aria-pressed="false"><span class="l-inner"><span class="l-face l-front"><span class="l-no">4</span><span class="l-tap"><span class="en">Tap</span><span class="es">Toca</span></span><svg class="l-ico" viewBox="0 0 100 100" aria-hidden="true"><use href="#l-chorizo"/></svg><span class="l-cap">El Chorizo</span></span><span class="l-face l-back"><span class="l-no">4</span><span class="l-bt">El Chorizo</span><span class="l-bd"><span class="en">Chorizo street taco on a corn tortilla, with onions and cilantro.</span><span class="es">Taco callejero de chorizo en tortilla de maíz, con cebolla y cilantro.</span></span><span class="l-bp">$2.75</span></span></span></button><button type="button" class="l-card" aria-pressed="false"><span class="l-inner"><span class="l-face l-front"><span class="l-no">5</span><span class="l-tap"><span class="en">Tap</span><span class="es">Toca</span></span><svg class="l-ico" viewBox="0 0 100 100" aria-hidden="true"><use href="#l-barbacoa"/></svg><span class="l-cap">La Birria</span></span><span class="l-face l-back"><span class="l-no">5</span><span class="l-bt">La Birria</span><span class="l-bd"><span class="en">Birria tacos: corn tortillas, melted cheese and consommé for dipping.</span><span class="es">Tacos de birria: tortillas de maíz, queso derretido y consomé para remojar.</span></span><span class="l-bp">$14.95</span></span></span></button><button type="button" class="l-card" aria-pressed="false"><span class="l-inner"><span class="l-face l-front"><span class="l-no">6</span><span class="l-tap"><span class="en">Tap</span><span class="es">Toca</span></span><svg class="l-ico" viewBox="0 0 100 100" aria-hidden="true"><use href="#l-quesadilla"/></svg><span class="l-cap">La Quesadilla</span></span><span class="l-face l-back"><span class="l-no">6</span><span class="l-bt">La Quesadilla</span><span class="l-bd"><span class="en">Flour tortillas, melted cheese, your choice of meat, rice and beans.</span><span class="es">Tortillas de harina, queso derretido, la carne que quieras, arroz y frijoles.</span></span><span class="l-bp">$12.95</span></span></span></button><button type="button" class="l-card" aria-pressed="false"><span class="l-inner"><span class="l-face l-front"><span class="l-no">7</span><span class="l-tap"><span class="en">Tap</span><span class="es">Toca</span></span><svg class="l-ico" viewBox="0 0 100 100" aria-hidden="true"><use href="#l-torta"/></svg><span class="l-cap">La Torta</span></span><span class="l-face l-back"><span class="l-no">7</span><span class="l-bt">La Torta</span><span class="l-bd"><span class="en">Mexican bread, your choice of meat, beans, cheese, vegetables and sour cream.</span><span class="es">Pan mexicano, la carne que quieras, frijoles, queso, verduras y crema.</span></span><span class="l-bp">$12.95</span></span></span></button><button type="button" class="l-card" aria-pressed="false"><span class="l-inner"><span class="l-face l-front"><span class="l-no">8</span><span class="l-tap"><span class="en">Tap</span><span class="es">Toca</span></span><svg class="l-ico" viewBox="0 0 100 100" aria-hidden="true"><use href="#l-burrito"/></svg><span class="l-cap">El Burrito</span></span><span class="l-face l-back"><span class="l-no">8</span><span class="l-bt">El Burrito</span><span class="l-bd"><span class="en">Flour tortilla, meat, beans, rice, vegetables and sour cream.</span><span class="es">Tortilla de harina, carne, frijoles, arroz, verduras y crema.</span></span><span class="l-bp">$12.95</span></span></span></button><button type="button" class="l-card" aria-pressed="false"><span class="l-inner"><span class="l-face l-front"><span class="l-no">9</span><span class="l-tap"><span class="en">Tap</span><span class="es">Toca</span></span><svg class="l-ico" viewBox="0 0 100 100" aria-hidden="true"><use href="#l-gringa"/></svg><span class="l-cap">El Desayuno</span></span><span class="l-face l-back"><span class="l-no">9</span><span class="l-bt">El Desayuno</span><span class="l-bd"><span class="en">Breakfast taco: fresh cracked eggs and your protein, on flour or corn.</span><span class="es">Taco de desayuno: huevo fresco y tu proteína, en harina o maíz.</span></span><span class="l-bp">$3.00</span></span></span></button></div>
-      <h3 class="l-rest"><span class="en">The rest of the board</span><span class="es">El resto del menú</span></h3>
-      <div class="xm-grid"><div class="xm-col"><h3><span class="en">Street tacos</span><span class="es">Tacos callejeros</span></h3><p class="xm-sub"><span class="en">Onions &amp; cilantro · corn tortilla</span><span class="es">Cebolla y cilantro · tortilla de maíz</span></p><ul class="xm-l"><li><span><span class="en">Beef</span><span class="es">Res</span></span><b class="p">$2.95</b></li><li><span>Pastor</span><b class="p">$2.75</b></li><li><span><span class="en">Chicken</span><span class="es">Pollo</span></span><b class="p">$2.75</b></li><li><span>Chicharrón (verde)</span><b class="p">$2.75</b></li><li><span>Chorizo</span><b class="p">$2.75</b></li><li><span>Tripa</span><b class="p">$3.95</b></li></ul><p class="xm-sub"><span class="en">Flour tortilla upgrade</span><span class="es">Cambio a tortilla de harina</span> <b>+$1.50</b></p></div><div class="xm-col xm-wide"><h3><span class="en">Cravings: plates, burritos and more</span><span class="es">Antojos: platillos, burritos y más</span></h3><ul class="xm-l"><li><span><span class="en">Birria tacos</span><span class="es">Tacos de birria</span><small><span class="en">Corn tortillas, melted cheese, consommé dipping broth</span><span class="es">Tortillas de maíz, queso derretido y consomé para remojar</span></small></span><b class="p">$14.95</b></li><li><span><span class="en">Parrillada mix</span><span class="es">Parrillada mixta</span><small><span class="en">Beef ribs, grilled chicken, sausage, rice, beans, pico de gallo</span><span class="es">Costillas de res, pollo asado, salchicha, arroz, frijoles y pico de gallo</span></small></span><b class="p">$18.95</b></li><li><span>Burrito<small><span class="en">Flour tortilla, meat, beans, rice, vegetables, sour cream</span><span class="es">Tortilla de harina, carne, frijoles, arroz, verduras y crema</span></small></span><b class="p">$12.95</b></li><li><span>Gordita<small><span class="en">Handmade masa, beans, meat &amp; fresh toppings</span><span class="es">Masa hecha a mano, frijoles, carne y sus toppings frescos</span></small></span><b class="p">$6.95</b></li><li><span>Torta<small><span class="en">Mexican bread, choice of meat, beans, cheese, vegetables, sour cream</span><span class="es">Pan mexicano, la carne que quieras, frijoles, queso, verduras y crema</span></small></span><b class="p">$12.95</b></li><li><span>Quesadilla<small><span class="en">Flour tortillas, melted cheese, choice of meat, rice &amp; beans</span><span class="es">Tortillas de harina, queso derretido, la carne que quieras, arroz y frijoles</span></small></span><b class="p">$12.95</b></li><li><span><span class="en">Fajitas (chicken)</span><span class="es">Fajitas (pollo)</span><small><span class="en">Served with rice, beans, grilled onions &amp; tortillas</span><span class="es">Con arroz, frijoles, cebolla asada y tortillas</span></small></span><b class="p">$15.95</b></li><li><span><span class="en">Fajitas (beef or mix)</span><span class="es">Fajitas (res o mixtas)</span><small><span class="en">Served with rice, beans, grilled onions &amp; tortillas</span><span class="es">Con arroz, frijoles, cebolla asada y tortillas</span></small></span><b class="p">$16.95</b></li><li><span>Flautas<small><span class="en">Crispy chicken flautas, rice, beans, sour cream</span><span class="es">Flautas de pollo doraditas, arroz, frijoles y crema</span></small></span><b class="p">$11.95</b></li><li><span><span class="en">Hamburger</span><span class="es">Hamburguesa</span><small><span class="en">Beef patty, cheese, lettuce, tomato, pickles, fries</span><span class="es">Carne de res, queso, lechuga, tomate, pepinillos y papas</span></small></span><b class="p">$11.95</b></li></ul></div></div>
+      <h3 class="l-rest"><span class="en">The whole menu</span><span class="es">El menú completo</span></h3>
+      <div class="xm-grid xm-full"><div class="xm-col"><h3><span class="en">Street tacos</span><span class="es">Tacos callejeros</span></h3><p class="xm-sub"><span class="en">Onions &amp; cilantro · corn tortilla</span><span class="es">Cebolla y cilantro · tortilla de maíz</span></p><ul class="xm-l"><li><span><span class="en">Beef</span><span class="es">Res</span></span><b class="p">$2.95</b></li><li><span>Pastor</span><b class="p">$2.75</b></li><li><span><span class="en">Chicken</span><span class="es">Pollo</span></span><b class="p">$2.75</b></li><li><span>Chicharrón (verde)</span><b class="p">$2.75</b></li><li><span>Chorizo</span><b class="p">$2.75</b></li><li><span>Tripa</span><b class="p">$3.95</b></li></ul><p class="xm-sub"><span class="en">Flour tortilla upgrade</span><span class="es">Cambio a tortilla de harina</span> <b>+$1.50</b></p></div><div class="xm-col xm-wide"><h3><span class="en">Cravings: plates, burritos and more</span><span class="es">Antojos: platillos, burritos y más</span></h3><ul class="xm-l"><li><span><span class="en">Birria tacos</span><span class="es">Tacos de birria</span><small><span class="en">Corn tortillas, melted cheese, consommé dipping broth</span><span class="es">Tortillas de maíz, queso derretido y consomé para remojar</span></small></span><b class="p">$14.95</b></li><li><span><span class="en">Parrillada mix</span><span class="es">Parrillada mixta</span><small><span class="en">Beef ribs, grilled chicken, sausage, rice, beans, pico de gallo</span><span class="es">Costillas de res, pollo asado, salchicha, arroz, frijoles y pico de gallo</span></small></span><b class="p">$18.95</b></li><li><span>Burrito<small><span class="en">Flour tortilla, meat, beans, rice, vegetables, sour cream</span><span class="es">Tortilla de harina, carne, frijoles, arroz, verduras y crema</span></small></span><b class="p">$12.95</b></li><li><span>Gordita<small><span class="en">Handmade masa, beans, meat &amp; fresh toppings</span><span class="es">Masa hecha a mano, frijoles, carne y sus toppings frescos</span></small></span><b class="p">$6.95</b></li><li><span>Torta<small><span class="en">Mexican bread, choice of meat, beans, cheese, vegetables, sour cream</span><span class="es">Pan mexicano, la carne que quieras, frijoles, queso, verduras y crema</span></small></span><b class="p">$12.95</b></li><li><span>Quesadilla<small><span class="en">Flour tortillas, melted cheese, choice of meat, rice &amp; beans</span><span class="es">Tortillas de harina, queso derretido, la carne que quieras, arroz y frijoles</span></small></span><b class="p">$12.95</b></li><li><span><span class="en">Fajitas (chicken)</span><span class="es">Fajitas (pollo)</span><small><span class="en">Served with rice, beans, grilled onions &amp; tortillas</span><span class="es">Con arroz, frijoles, cebolla asada y tortillas</span></small></span><b class="p">$15.95</b></li><li><span><span class="en">Fajitas (beef or mix)</span><span class="es">Fajitas (res o mixtas)</span><small><span class="en">Served with rice, beans, grilled onions &amp; tortillas</span><span class="es">Con arroz, frijoles, cebolla asada y tortillas</span></small></span><b class="p">$16.95</b></li><li><span>Flautas<small><span class="en">Crispy chicken flautas, rice, beans, sour cream</span><span class="es">Flautas de pollo doraditas, arroz, frijoles y crema</span></small></span><b class="p">$11.95</b></li><li><span><span class="en">Hamburger</span><span class="es">Hamburguesa</span><small><span class="en">Beef patty, cheese, lettuce, tomato, pickles, fries</span><span class="es">Carne de res, queso, lechuga, tomate, pepinillos y papas</span></small></span><b class="p">$11.95</b></li></ul></div></div>
       <div class="xm-grid"><div class="xm-col"><h3><span class="en">Taco toppings</span><span class="es">Extras para tus tacos</span></h3><ul class="xm-l"><li><span><span class="en">Avocado</span><span class="es">Aguacate</span></span><b class="p">$0.50</b></li><li><span><span class="en">Cheese</span><span class="es">Queso</span></span><b class="p">$0.50</b></li><li><span><span class="en">Sour cream</span><span class="es">Crema</span></span><b class="p">$0.35</b></li><li><span><span class="en">Extra salsa</span><span class="es">Salsa extra</span></span><b class="p">$0.50</b></li></ul></div><div class="xm-col"><h3>Snacks</h3><ul class="xm-l"><li><span>Elote en vaso<small><span class="en">12 oz cup</span><span class="es">Vaso de 12 oz</span></small></span><b class="p">$5.00</b></li><li><span><span class="en">Hot dogs, 3 for</span><span class="es">Hot dogs, 3 por</span><small><span class="en">Mayo, mustard, ketchup, grilled onion, pico de gallo</span><span class="es">Mayonesa, mostaza, ketchup, cebolla asada, pico de gallo</span></small></span><b class="p">$5.00</b></li></ul></div><div class="xm-col"><h3><span class="en">Drinks</span><span class="es">Bebidas</span></h3><ul class="xm-l"><li><span>Aguas frescas<small><span class="en">Horchata or lemonade, half liter</span><span class="es">Horchata o limonada, medio litro</span></small></span><b class="p">$5.00</b></li><li><span><span class="en">Mexican Coke</span><span class="es">Coca mexicana</span><small><span class="en">500 ml bottle</span><span class="es">Botella de medio litro</span></small></span><b class="p">$4.00</b></li><li><span>Jarritos<small><span class="en">Pineapple or mandarin</span><span class="es">Piña o mandarina</span></small></span><b class="p">$3.00</b></li><li><span><span class="en">Canned soda</span><span class="es">Refresco de lata</span><small><span class="en">Coke, Dr Pepper or Sprite</span><span class="es">Coca, Dr Pepper o Sprite</span></small></span><b class="p">$2.00</b></li><li><span><span class="en">Bottled water</span><span class="es">Agua de botella</span></span><b class="p"><span class="en">Ask at the truck</span><span class="es">Pregunta en la troca</span></b></li></ul></div></div><div class="xm-tue"><span class="xm-k">Taco Tuesday</span><strong>$11.95</strong><span><span class="en">5 street tacos on corn tortillas with onions &amp; cilantro: pastor, chicken, beef, chicharrón or chorizo.</span><span class="es">5 tacos callejeros en tortilla de maíz con cebolla y cilantro: pastor, pollo, res, chicharrón o chorizo.</span></span></div>
     </div>
   </section>
@@ -1561,7 +1570,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
           <form class="p-form" data-form novalidate>
             <textarea name="order" hidden data-porder></textarea>
             <label><span class="en">Name for the order</span><span class="es">Nombre para el pedido</span><input name="name" type="text" autocomplete="given-name" maxlength="80"></label>
-            <label><span class="en">Notes</span><span class="es">Notas</span><textarea name="notes" rows="2" maxlength="400" placeholder="—"></textarea></label>
+            <label><span class="en">Notes</span><span class="es">Notas</span><textarea name="notes" rows="2" maxlength="400"></textarea></label>
             <button type="button" class="p-big" data-pcall><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="en">Call with this order</span><span class="es">Llamar con este pedido</span></button>
             <button type="submit" class="p-sec"><span class="en">Send order (preview)</span><span class="es">Enviar pedido (vista previa)</span></button>
             <p class="p-small"><span class="en"><b>Call with this order</b> copies your list and opens your phone app. <b>Send order</b> shows how online orders would look; this sample never sends anything.</span><span class="es"><b>Llamar con este pedido</b> copia tu lista y abre el teléfono. <b>Enviar pedido</b> muestra cómo se verían los pedidos en línea; esta muestra nunca envía nada.</span></p>
@@ -1685,7 +1694,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
         <div class="b-ad big"><span class="b-cat"><span class="en">Personals</span><span class="es">Corazones solitarios</span></span><h3>Fajitas</h3><p><span class="en">Rice, beans, grilled onions and tortillas seek a plate to share. Chicken $15.95, beef or mix $16.95.</span><span class="es">Arroz, frijoles, cebolla asada y tortillas buscan un plato para compartir. Pollo $15.95, res o mixtas $16.95.</span></p><span class="b-pr"><span class="en">From</span><span class="es">Desde</span> $15.95</span></div>
       </div>
       <div class="b-shead b-sub"><span class="b-sect">B1a</span><h2><span class="en">Complete listings</span><span class="es">Lista completa</span></h2></div>
-      <div class="xm-grid"><div class="xm-col"><h3><span class="en">Street tacos</span><span class="es">Tacos callejeros</span></h3><p class="xm-sub"><span class="en">Onions &amp; cilantro · corn tortilla</span><span class="es">Cebolla y cilantro · tortilla de maíz</span></p><ul class="xm-l"><li><span><span class="en">Beef</span><span class="es">Res</span></span><b class="p">$2.95</b></li><li><span>Pastor</span><b class="p">$2.75</b></li><li><span><span class="en">Chicken</span><span class="es">Pollo</span></span><b class="p">$2.75</b></li><li><span>Chicharrón (verde)</span><b class="p">$2.75</b></li><li><span>Chorizo</span><b class="p">$2.75</b></li><li><span>Tripa</span><b class="p">$3.95</b></li></ul><p class="xm-sub"><span class="en">Flour tortilla upgrade</span><span class="es">Cambio a tortilla de harina</span> <b>+$1.50</b></p></div><div class="xm-col xm-wide"><h3><span class="en">Cravings: plates, burritos and more</span><span class="es">Antojos: platillos, burritos y más</span></h3><ul class="xm-l"><li><span><span class="en">Birria tacos</span><span class="es">Tacos de birria</span><small><span class="en">Corn tortillas, melted cheese, consommé dipping broth</span><span class="es">Tortillas de maíz, queso derretido y consomé para remojar</span></small></span><b class="p">$14.95</b></li><li><span><span class="en">Parrillada mix</span><span class="es">Parrillada mixta</span><small><span class="en">Beef ribs, grilled chicken, sausage, rice, beans, pico de gallo</span><span class="es">Costillas de res, pollo asado, salchicha, arroz, frijoles y pico de gallo</span></small></span><b class="p">$18.95</b></li><li><span>Burrito<small><span class="en">Flour tortilla, meat, beans, rice, vegetables, sour cream</span><span class="es">Tortilla de harina, carne, frijoles, arroz, verduras y crema</span></small></span><b class="p">$12.95</b></li><li><span>Gordita<small><span class="en">Handmade masa, beans, meat &amp; fresh toppings</span><span class="es">Masa hecha a mano, frijoles, carne y sus toppings frescos</span></small></span><b class="p">$6.95</b></li><li><span>Torta<small><span class="en">Mexican bread, choice of meat, beans, cheese, vegetables, sour cream</span><span class="es">Pan mexicano, la carne que quieras, frijoles, queso, verduras y crema</span></small></span><b class="p">$12.95</b></li><li><span>Quesadilla<small><span class="en">Flour tortillas, melted cheese, choice of meat, rice &amp; beans</span><span class="es">Tortillas de harina, queso derretido, la carne que quieras, arroz y frijoles</span></small></span><b class="p">$12.95</b></li><li><span><span class="en">Fajitas (chicken)</span><span class="es">Fajitas (pollo)</span><small><span class="en">Served with rice, beans, grilled onions &amp; tortillas</span><span class="es">Con arroz, frijoles, cebolla asada y tortillas</span></small></span><b class="p">$15.95</b></li><li><span><span class="en">Fajitas (beef or mix)</span><span class="es">Fajitas (res o mixtas)</span><small><span class="en">Served with rice, beans, grilled onions &amp; tortillas</span><span class="es">Con arroz, frijoles, cebolla asada y tortillas</span></small></span><b class="p">$16.95</b></li><li><span>Flautas<small><span class="en">Crispy chicken flautas, rice, beans, sour cream</span><span class="es">Flautas de pollo doraditas, arroz, frijoles y crema</span></small></span><b class="p">$11.95</b></li><li><span><span class="en">Hamburger</span><span class="es">Hamburguesa</span><small><span class="en">Beef patty, cheese, lettuce, tomato, pickles, fries</span><span class="es">Carne de res, queso, lechuga, tomate, pepinillos y papas</span></small></span><b class="p">$11.95</b></li></ul></div></div>
+      <div class="xm-grid xm-full"><div class="xm-col"><h3><span class="en">Street tacos</span><span class="es">Tacos callejeros</span></h3><p class="xm-sub"><span class="en">Onions &amp; cilantro · corn tortilla</span><span class="es">Cebolla y cilantro · tortilla de maíz</span></p><ul class="xm-l"><li><span><span class="en">Beef</span><span class="es">Res</span></span><b class="p">$2.95</b></li><li><span>Pastor</span><b class="p">$2.75</b></li><li><span><span class="en">Chicken</span><span class="es">Pollo</span></span><b class="p">$2.75</b></li><li><span>Chicharrón (verde)</span><b class="p">$2.75</b></li><li><span>Chorizo</span><b class="p">$2.75</b></li><li><span>Tripa</span><b class="p">$3.95</b></li></ul><p class="xm-sub"><span class="en">Flour tortilla upgrade</span><span class="es">Cambio a tortilla de harina</span> <b>+$1.50</b></p></div><div class="xm-col xm-wide"><h3><span class="en">Cravings: plates, burritos and more</span><span class="es">Antojos: platillos, burritos y más</span></h3><ul class="xm-l"><li><span><span class="en">Birria tacos</span><span class="es">Tacos de birria</span><small><span class="en">Corn tortillas, melted cheese, consommé dipping broth</span><span class="es">Tortillas de maíz, queso derretido y consomé para remojar</span></small></span><b class="p">$14.95</b></li><li><span><span class="en">Parrillada mix</span><span class="es">Parrillada mixta</span><small><span class="en">Beef ribs, grilled chicken, sausage, rice, beans, pico de gallo</span><span class="es">Costillas de res, pollo asado, salchicha, arroz, frijoles y pico de gallo</span></small></span><b class="p">$18.95</b></li><li><span>Burrito<small><span class="en">Flour tortilla, meat, beans, rice, vegetables, sour cream</span><span class="es">Tortilla de harina, carne, frijoles, arroz, verduras y crema</span></small></span><b class="p">$12.95</b></li><li><span>Gordita<small><span class="en">Handmade masa, beans, meat &amp; fresh toppings</span><span class="es">Masa hecha a mano, frijoles, carne y sus toppings frescos</span></small></span><b class="p">$6.95</b></li><li><span>Torta<small><span class="en">Mexican bread, choice of meat, beans, cheese, vegetables, sour cream</span><span class="es">Pan mexicano, la carne que quieras, frijoles, queso, verduras y crema</span></small></span><b class="p">$12.95</b></li><li><span>Quesadilla<small><span class="en">Flour tortillas, melted cheese, choice of meat, rice &amp; beans</span><span class="es">Tortillas de harina, queso derretido, la carne que quieras, arroz y frijoles</span></small></span><b class="p">$12.95</b></li><li><span><span class="en">Fajitas (chicken)</span><span class="es">Fajitas (pollo)</span><small><span class="en">Served with rice, beans, grilled onions &amp; tortillas</span><span class="es">Con arroz, frijoles, cebolla asada y tortillas</span></small></span><b class="p">$15.95</b></li><li><span><span class="en">Fajitas (beef or mix)</span><span class="es">Fajitas (res o mixtas)</span><small><span class="en">Served with rice, beans, grilled onions &amp; tortillas</span><span class="es">Con arroz, frijoles, cebolla asada y tortillas</span></small></span><b class="p">$16.95</b></li><li><span>Flautas<small><span class="en">Crispy chicken flautas, rice, beans, sour cream</span><span class="es">Flautas de pollo doraditas, arroz, frijoles y crema</span></small></span><b class="p">$11.95</b></li><li><span><span class="en">Hamburger</span><span class="es">Hamburguesa</span><small><span class="en">Beef patty, cheese, lettuce, tomato, pickles, fries</span><span class="es">Carne de res, queso, lechuga, tomate, pepinillos y papas</span></small></span><b class="p">$11.95</b></li></ul></div></div>
       <div class="xm-grid"><div class="xm-col"><h3><span class="en">Taco toppings</span><span class="es">Extras para tus tacos</span></h3><ul class="xm-l"><li><span><span class="en">Avocado</span><span class="es">Aguacate</span></span><b class="p">$0.50</b></li><li><span><span class="en">Cheese</span><span class="es">Queso</span></span><b class="p">$0.50</b></li><li><span><span class="en">Sour cream</span><span class="es">Crema</span></span><b class="p">$0.35</b></li><li><span><span class="en">Extra salsa</span><span class="es">Salsa extra</span></span><b class="p">$0.50</b></li></ul></div><div class="xm-col"><h3>Snacks</h3><ul class="xm-l"><li><span>Elote en vaso<small><span class="en">12 oz cup</span><span class="es">Vaso de 12 oz</span></small></span><b class="p">$5.00</b></li><li><span><span class="en">Hot dogs, 3 for</span><span class="es">Hot dogs, 3 por</span><small><span class="en">Mayo, mustard, ketchup, grilled onion, pico de gallo</span><span class="es">Mayonesa, mostaza, ketchup, cebolla asada, pico de gallo</span></small></span><b class="p">$5.00</b></li></ul></div><div class="xm-col"><h3><span class="en">Drinks</span><span class="es">Bebidas</span></h3><ul class="xm-l"><li><span>Aguas frescas<small><span class="en">Horchata or lemonade, half liter</span><span class="es">Horchata o limonada, medio litro</span></small></span><b class="p">$5.00</b></li><li><span><span class="en">Mexican Coke</span><span class="es">Coca mexicana</span><small><span class="en">500 ml bottle</span><span class="es">Botella de medio litro</span></small></span><b class="p">$4.00</b></li><li><span>Jarritos<small><span class="en">Pineapple or mandarin</span><span class="es">Piña o mandarina</span></small></span><b class="p">$3.00</b></li><li><span><span class="en">Canned soda</span><span class="es">Refresco de lata</span><small><span class="en">Coke, Dr Pepper or Sprite</span><span class="es">Coca, Dr Pepper o Sprite</span></small></span><b class="p">$2.00</b></li><li><span><span class="en">Bottled water</span><span class="es">Agua de botella</span></span><b class="p"><span class="en">Ask at the truck</span><span class="es">Pregunta en la troca</span></b></li></ul></div></div><div class="xm-tue"><span class="xm-k">Taco Tuesday</span><strong>$11.95</strong><span><span class="en">5 street tacos on corn tortillas with onions &amp; cilantro: pastor, chicken, beef, chicharrón or chorizo.</span><span class="es">5 tacos callejeros en tortilla de maíz con cebolla y cilantro: pastor, pollo, res, chicharrón o chorizo.</span></span></div>
     </section>
 
@@ -1706,7 +1715,7 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
     <section class="b-sec wrap" aria-label="Photos / Fotos">
       <div class="b-shead"><span class="b-sect">B3</span><h2><span class="en">In pictures</span><span class="es">En imágenes</span></h2></div>
       <div class="b-pics">
-        <figure class="b-fig w"><div class="ph has-img" data-slot="5"></div><figcaption><span class="en">Now serving breakfast, on the back of the trailer.</span><span class="es">Ya hay desayunos, en la parte de atrás del tráiler.</span></figcaption></figure>
+        <figure class="b-fig"><div class="ph has-img" data-slot="5"></div><figcaption><span class="en">Now serving breakfast, on the back of the trailer.</span><span class="es">Ya hay desayunos, en la parte de atrás del tráiler.</span></figcaption></figure>
         <figure class="b-fig"><div class="ph has-img" data-slot="2"></div><figcaption><span class="en">Pastor on the left, fajita on the right.</span><span class="es">Pastor a la izquierda, fajita a la derecha.</span></figcaption></figure>
         <figure class="b-fig"><div class="ph has-img" data-slot="4"></div><figcaption><span class="en">The menu board.</span><span class="es">El menú.</span></figcaption></figure>
         <figure class="b-fig"><div class="ph has-img" data-slot="6"></div><figcaption><span class="en">Fideo soup.</span><span class="es">Sopa de fideo.</span></figcaption></figure>
@@ -1839,23 +1848,31 @@ a[href^="tel:"],a[href^="sms:"],.nw{white-space:nowrap}
   const lang = () => root.dataset.lang === 'es' ? 'es' : 'en';
   const pad = n => String(n).padStart(2, '0');
 
-  /* 1 · Medianoche: visitor's clock and time left until midnight */
+  /* 1 · Medianoche: Houston's clock and the time left until midnight there, wherever the visitor is */
+  const TZ = 'America/Chicago';
+  function houston(){
+    const d = new Date();
+    try{
+      const p = {};
+      new Intl.DateTimeFormat('en-US', {timeZone:TZ, hour:'2-digit', minute:'2-digit', second:'2-digit', hourCycle:'h23'}).formatToParts(d).forEach(x => { p[x.type] = x.value; });
+      return [+p.hour % 24, +p.minute, +p.second];
+    }catch(e){ return [d.getHours(), d.getMinutes(), d.getSeconds()]; }
+  }
   const nowEls = document.querySelectorAll('[data-mn-now]');
   const hEl = document.querySelector('[data-mn-h]'), mEl = document.querySelector('[data-mn-m]'), sEl = document.querySelector('[data-mn-s]');
   const msg = document.querySelector('[data-mn-msg]'), late = document.querySelector('[data-mn-late]');
   function tick(){
-    const d = new Date();
+    const d = new Date(), now = houston();
     nowEls.forEach(el => {
       try{
-        const t = d.toLocaleTimeString(el.dataset.mnNow === 'es' ? 'es-MX' : 'en-US', {hour:'numeric', minute:'2-digit', second:'2-digit', hour12:true}).match(/^([\d:]+)\s*(.*)$/);
+        const t = d.toLocaleTimeString(el.dataset.mnNow === 'es' ? 'es-MX' : 'en-US', {timeZone:TZ, hour:'numeric', minute:'2-digit', second:'2-digit', hour12:true}).match(/^([\d:]+)\s*(.*)$/);
         el.textContent = t[1]; el.dataset.ap = t[2]; /* the AM or PM is drawn smaller, after the digits */
       }
-      catch(e){ el.textContent = pad(d.getHours()) + ':' + pad(d.getMinutes()) + ':' + pad(d.getSeconds()); }
+      catch(e){ el.textContent = now.map(n => pad(n)).join(':'); }
     });
-    const mid = new Date(d); mid.setHours(24, 0, 0, 0);
-    let left = Math.max(0, Math.floor((mid - d) / 1000));
+    const left = 86400 - (now[0] * 3600 + now[1] * 60 + now[2]);
     /* right after midnight the kitchen has just closed; opening time is unknown, so say only that */
-    const afterMidnight = d.getHours() < 4;
+    const afterMidnight = now[0] < 4;
     if (hEl){
       hEl.textContent = afterMidnight ? '00' : pad(Math.floor(left / 3600));
       mEl.textContent = afterMidnight ? '00' : pad(Math.floor(left % 3600 / 60));
